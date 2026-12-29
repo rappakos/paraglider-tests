@@ -100,7 +100,6 @@ uvicorn main:app --reload --host 127.0.0.1 --port 3978
 
 Notes:
 - Database setup is intentionally skipped here. The app expects an existing `glider_tests.db` file in the repository root.
-- The app uses Playwright for web scraping. Playwright will download necessary browser binaries automatically on first use.
 - Air Turquoise OCR additionally requires the system packages `tesseract-ocr` and `poppler-utils` on Debian-based Linux systems such as Linux Mint.
 
 ### Run on Android

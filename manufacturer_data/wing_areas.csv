@@ -1,0 +1,1046 @@
+manufacturer,model,size,area_flat_m2,area_projected_m2,source
+Advance,ALPHA,22,21.57,18.63,advance/alpha
+Advance,ALPHA,24,23.66,20.44,advance/alpha
+Advance,ALPHA,26,25.86,22.13,advance/alpha
+Advance,ALPHA,28,28.36,24.26,advance/alpha
+Advance,ALPHA,31,31.85,27.25,advance/alpha
+Advance,ALPHA 8 DLS,22,21.57,18.63,advance/alpha-dls
+Advance,ALPHA 8 DLS,24,23.66,20.44,advance/alpha-dls
+Advance,ALPHA 8 DLS,26,25.86,22.13,advance/alpha-dls
+Advance,ALPHA 8 DLS,28,28.36,24.26,advance/alpha-dls
+Advance,ALPHA 8 DLS,31,31.85,27.25,advance/alpha-dls
+Advance,BIBETA 6,38,38.1,32.3,advance/bibeta-6
+Advance,BIBETA 6,41,40.8,34.5,advance/bibeta-6
+Advance,Epsilon 10 DLS,22,22,18.5,advance/epsilon-dls
+Advance,Epsilon 10 DLS,24,23.7,20,advance/epsilon-dls
+Advance,Epsilon 10 DLS,26,25.7,21.7,advance/epsilon-dls
+Advance,Epsilon 10 DLS,28,27.6,23.3,advance/epsilon-dls
+Advance,Epsilon 10 DLS,30,29.6,24.9,advance/epsilon-dls
+Advance,IOTA 3 DLS,21,21.78,18.57,advance/iota-dls
+Advance,IOTA 3 DLS,23,23.48,19.94,advance/iota-dls
+Advance,IOTA 3 DLS,25,25.18,21.39,advance/iota-dls
+Advance,IOTA 3 DLS,27,27.23,23.13,advance/iota-dls
+Advance,IOTA 3 DLS,29,29.24,24.83,advance/iota-dls
+Advance,OMEGA XA 5 ULS,21,20.7,17.4,advance/omega-uls
+Advance,OMEGA XA 5 ULS,22,21.54,18.1,advance/omega-uls
+Advance,OMEGA XA 5 ULS,23,22.48,18.9,advance/omega-uls
+Advance,OMEGA XA 5 ULS,24,23.75,19.96,advance/omega-uls
+Advance,Pi 4,14,14,12.28,advance/pi-uls
+Advance,Pi 4,16,16,14.03,advance/pi-uls
+Advance,Pi 4,18,18,15.94,advance/pi-uls
+Advance,Pi 4,20,20,17.76,advance/pi-uls
+Advance,Pi 4,22,22,19.59,advance/pi-uls
+Advance,Pi 4,24,24,21.42,advance/pi-uls
+Advance,Pi 4,26,26,23.24,advance/pi-uls
+Advance,PIBI,37,37.2,31.8,advance/pibi
+Advance,SIGMA 12 DLS,20,20.36,17.35,advance/sigma-dls
+Advance,SIGMA 12 DLS,22,21.96,18.71,advance/sigma-dls
+Advance,SIGMA 12 DLS,24,23.53,20.05,advance/sigma-dls
+Advance,SIGMA 12 DLS,26,25.47,21.7,advance/sigma-dls
+Advance,SIGMA 12 DLS,28,27.34,23.3,advance/sigma-dls
+Advance,TAU DLS,19,19.1,16.3,advance/tau-dls
+Advance,TAU DLS,20,20.1,17.15,advance/tau-dls
+Advance,TAU DLS,21,21.5,18.35,advance/tau-dls
+Advance,TAU DLS,23,22.8,19.46,advance/tau-dls
+Advance,TAU DLS,25,24.3,20.74,advance/tau-dls
+Advance,TAU DLS,27,26.55,22.66,advance/tau-dls
+Advance,THETA ULS,21,21.52,18.26,advance/theta-uls
+Advance,THETA ULS,23,23.33,19.8,advance/theta-uls
+Advance,THETA ULS,25,25.42,21.58,advance/theta-uls
+Advance,THETA ULS,27,27.33,23.2,advance/theta-uls
+Advance,THETA ULS,29,29.13,24.73,advance/theta-uls
+AirDesign,Eazy 4,XXS,19.78,17.09,airdesign/eazy-4
+AirDesign,Eazy 4,XS,22.29,19.26,airdesign/eazy-4
+AirDesign,Eazy 4,S,24.81,21.43,airdesign/eazy-4
+AirDesign,Eazy 4,M,27.21,23.5,airdesign/eazy-4
+AirDesign,Eazy 4,L,29.68,25.64,airdesign/eazy-4
+AirDesign,Eazy 4,XL,32.21,27.82,airdesign/eazy-4
+AirDesign,Exta,12,11.88,10.26,airdesign/exta
+AirDesign,Exta,16,15.83,13.68,airdesign/exta
+AirDesign,Exta,18,17.8,15.37,airdesign/exta
+AirDesign,Exta,21,20.59,17.79,airdesign/exta
+AirDesign,Hero 2,XXS,18.9,16.18,airdesign/hero-2
+AirDesign,Hero 2,XS,20.3,17.38,airdesign/hero-2
+AirDesign,Hero 2,S,21.7,18.58,airdesign/hero-2
+AirDesign,Hero 2,M,23.39,20.03,airdesign/hero-2
+AirDesign,Hero 2,ML,25.1,21.49,airdesign/hero-2
+AirDesign,Hero 2,L,26.81,22.96,airdesign/hero-2
+AirDesign,Hero XPed,XXS,18.98,16.25,airdesign/hero-xped
+AirDesign,Hero XPed,XS,20.3,17.38,airdesign/hero-xped
+AirDesign,Hero XPed,S,21.86,18.72,airdesign/hero-xped
+AirDesign,Hero XPed,M,23.32,19.96,airdesign/hero-xped
+AirDesign,Hike XPed,36,36.3,31.35,airdesign/hike-xped
+AirDesign,LiVi 2,XXS,19.33,16.41,airdesign/livi-2
+AirDesign,LiVi 2,XS,21.95,18.63,airdesign/livi-2
+AirDesign,LiVi 2,S,24.47,20.78,airdesign/livi-2
+AirDesign,LiVi 2,M,26.73,22.69,airdesign/livi-2
+AirDesign,LiVi 2,L,28.67,24.34,airdesign/livi-2
+AirDesign,Loco,16,16.34,14.12,airdesign/loco
+AirDesign,Ride 4,M,39.98,33.18,airdesign/ride-4
+AirDesign,Ride 4,40L,39.98,33.18,airdesign/ride-4
+AirDesign,Ride 4,43,42.55,35.12,airdesign/ride-4
+AirDesign,Rise 5,XXS,18.8,16.06,airdesign/rise-5
+AirDesign,Rise 5,XS,21.37,18.26,airdesign/rise-5
+AirDesign,Rise 5,S,23.85,20.38,airdesign/rise-5
+AirDesign,Rise 5,M,25.93,22.15,airdesign/rise-5
+AirDesign,Rise 5,L,28.09,24,airdesign/rise-5
+AirDesign,Rise 5,XL,30.04,25.67,airdesign/rise-5
+AirDesign,Ronin,12,12.18,10.32,airdesign/ronin
+AirDesign,Ronin,14,13.8,11.7,airdesign/ronin
+AirDesign,Ronin,16,16.06,13.61,airdesign/ronin
+AirDesign,Ronin,18,18.53,15.71,airdesign/ronin
+AirDesign,Soar 2,XXS,18.8,16.06,airdesign/soar-2
+AirDesign,Soar 2,XS,21.37,18.26,airdesign/soar-2
+AirDesign,Soar 2,S,23.85,20.38,airdesign/soar-2
+AirDesign,Soar 2,M,25.93,22.15,airdesign/soar-2
+AirDesign,Soar 2,L,28.09,24,airdesign/soar-2
+AirDesign,SuSi 4,14,14.09,12.18,airdesign/susi-4
+AirDesign,SuSi 4,16,16.34,14.12,airdesign/susi-4
+AirDesign,SuSi 4,18,18.72,16.17,airdesign/susi-4
+AirDesign,SuSi 4,21,21.16,18.28,airdesign/susi-4
+AirDesign,SuSi 4,23,23.61,20.4,airdesign/susi-4
+AirDesign,SuSi 4,26,25.96,22.43,airdesign/susi-4
+AirDesign,SuSi XPed,13,13.59,11.74,airdesign/susi-xped
+AirDesign,SuSi XPed,16,15.84,13.69,airdesign/susi-xped
+AirDesign,SuSi XPed,18,18.22,15.74,airdesign/susi-xped
+AirDesign,The new UFO,16,16.06,13.61,airdesign/the-new-ufo
+AirDesign,The new UFO,18,17.74,15.03,airdesign/the-new-ufo
+AirDesign,The new UFO,20,19.44,16.47,airdesign/the-new-ufo
+AirDesign,Vivo 3,XXS,19.33,16.41,airdesign/vivo-3
+AirDesign,Vivo 3,XS,21.95,18.63,airdesign/vivo-3
+AirDesign,Vivo 3,S,24.47,20.78,airdesign/vivo-3
+AirDesign,Vivo 3,M,26.73,22.69,airdesign/vivo-3
+AirDesign,Vivo 3,L,28.67,24.34,airdesign/vivo-3
+AirDesign,Vivo 3,XL,30.64,26.01,airdesign/vivo-3
+AirDesign,Volt 5,XXS,19.97,17.09,airdesign/volt-5
+AirDesign,Volt 5,XS,21.4,18.33,airdesign/volt-5
+AirDesign,Volt 5,S,22.85,19.56,airdesign/volt-5
+AirDesign,Volt 5,M,24.59,21.05,airdesign/volt-5
+AirDesign,Volt 5,ML,26.33,22.54,airdesign/volt-5
+AirDesign,Volt 5,L,28.07,24.03,airdesign/volt-5
+BGD,Adam 2,XS,21,17.9,bgd/adam-2
+BGD,Adam 2,S,23,19.7,bgd/adam-2
+BGD,Adam 2,M,25,21.4,bgd/adam-2
+BGD,Adam 2,ML,27,23.1,bgd/adam-2
+BGD,Adam 2,L,29,24.8,bgd/adam-2
+BGD,Adam Spot 2,S,22.1,18.6,bgd/adam-spot-2
+BGD,Adam Spot 2,M,25,21,bgd/adam-spot-2
+BGD,Adam Spot 2,ML,27.6,23.2,bgd/adam-spot-2
+BGD,Anda,XS,21,17.7,bgd/anda
+BGD,Anda,S,23,19.7,bgd/anda
+BGD,Anda,M,25,21,bgd/anda
+BGD,Anda,ML,27,24.5,bgd/anda
+BGD,Anda,L,29,26.3,bgd/anda
+BGD,Base 3,XS,20.9,17.7,bgd/base-3
+BGD,Base 3,S,22.7,19.2,bgd/base-3
+BGD,Base 3,M,24.4,20.6,bgd/base-3
+BGD,Base 3,ML,26.3,22.2,bgd/base-3
+BGD,Base 3,L,28.4,24,bgd/base-3
+BGD,Breeze,XS,20.9,17.7,bgd/breeze
+BGD,Breeze,S,22.7,19.2,bgd/breeze
+BGD,Breeze,M,24.4,20.6,bgd/breeze
+BGD,Breeze,ML,26.3,22.2,bgd/breeze
+BGD,Cure 3,S,21,17.6,bgd/cure-3
+BGD,Cure 3,M,22.5,18.9,bgd/cure-3
+BGD,Cure 3,ML,24.4,20.5,bgd/cure-3
+BGD,Cure 3,L,26.1,21.9,bgd/cure-3
+BGD,Diva 2,S,21,17.6,bgd/diva-2
+BGD,Diva 2,M,22.5,18.9,bgd/diva-2
+BGD,Diva 2,ML,23.5,19.7,bgd/diva-2
+BGD,Diva 2,L,25.5,21.4,bgd/diva-2
+BGD,Dual 3,38,38,32,bgd/dual-3
+BGD,Dual 3,41,41,34,bgd/dual-3
+BGD,Dual 3,43,43,37,bgd/dual-3
+BGD,Dual Lite,40,40,34.3,bgd/dual-lite
+BGD,Echo 2,XS,21,17.7,bgd/echo-2
+BGD,Echo 2,S,23,19.6,bgd/echo-2
+BGD,Echo 2,M,25,21,bgd/echo-2
+BGD,Echo 2,ML,27,22.7,bgd/echo-2
+BGD,Echo 2,L,29,24.5,bgd/echo-2
+BGD,Epic 2,XS,21,17.7,bgd/epic-2
+BGD,Epic 2,S,23,19.4,bgd/epic-2
+BGD,Epic 2,M,25,21.1,bgd/epic-2
+BGD,Epic 2,ML,27,22.8,bgd/epic-2
+BGD,Epic 2,L,29,24.5,bgd/epic-2
+BGD,Epic Freestyle 2,XS,21,17.9,bgd/epic-freestyle-2
+BGD,Epic Freestyle 2,S,23,19.6,bgd/epic-freestyle-2
+BGD,Epic Freestyle 2,M,25,21.2,bgd/epic-freestyle-2
+BGD,Epic Freestyle 2,ML,27,22.8,bgd/epic-freestyle-2
+BGD,Epic Freestyle 2,L,29,24.5,bgd/epic-freestyle-2
+BGD,Kiss 2,13,13,11.1,bgd/kiss-2
+BGD,Kiss 2,16,16,13.6,bgd/kiss-2
+BGD,Kiss 2,19,19,16.2,bgd/kiss-2
+BGD,Kiss 2,22,22,18.7,bgd/kiss-2
+BGD,Lynx 2,XS,19.5,16.5,bgd/lynx-2
+BGD,Lynx 2,S,21,17.8,bgd/lynx-2
+BGD,Lynx 2,M,23,19.5,bgd/lynx-2
+BGD,Lynx 2,ML,25,21.2,bgd/lynx-2
+BGD,Lynx 2,L,27,22.9,bgd/lynx-2
+BGD,Magic 2,XS,21,18.2,bgd/magic-2
+BGD,Magic 2,S,23,19.7,bgd/magic-2
+BGD,Magic 2,M,25,21.3,bgd/magic-2
+BGD,Magic 2,ML,27,23,bgd/magic-2
+BGD,Magic 2,L,29,24.7,bgd/magic-2
+BGD,Seed,14,14,11.9,bgd/seed
+BGD,Tigra,S,20,16.8,bgd/tigra
+BGD,Tigra,M,21.5,18.1,bgd/tigra
+BGD,Tigra,ML,23,19.4,bgd/tigra
+BGD,Tigra,L,24.5,20.6,bgd/tigra
+Flow,Albatroxx,13,13,10.7,flow/albatroxx
+Flow,Albatroxx,16,16,13.17,flow/albatroxx
+Flow,Albatroxx,19,19,15.63,flow/albatroxx
+Flow,Albatroxx,22,22.5,18.51,flow/albatroxx
+Flow,Cosmos 2,XXS,21.9,19.14,flow/cosmos-2
+Flow,Cosmos 2,XS,24.2,21,flow/cosmos-2
+Flow,Cosmos 2,S,25.8,22.22,flow/cosmos-2
+Flow,Cosmos 2,M,27.3,23.44,flow/cosmos-2
+Flow,Cosmos 2,L,29.3,25.47,flow/cosmos-2
+Flow,F2 Light,XS,22.4,19.1,flow/f2-light
+Flow,F2 Light,S,24,20.47,flow/f2-light
+Flow,F2 Light,M,26,22.12,flow/f2-light
+Flow,F2 Light,L,27.5,23.45,flow/f2-light
+Flow,Freedom 2,XS,22.4,19.1,flow/freedom-2
+Flow,Freedom 2,S,24,20.47,flow/freedom-2
+Flow,Freedom 2,M,26,22.12,flow/freedom-2
+Flow,Freedom 2,L,27.5,23.45,flow/freedom-2
+Flow,Fusion,S,22.95,19.56,flow/fusion
+Flow,Fusion,M,24.45,20.89,flow/fusion
+Flow,Fusion,ML,26.3,22.47,flow/fusion
+Flow,Fusion,L,28.4,24.14,flow/fusion
+Flow,Fusion Light,S,22.95,19.56,flow/fusion-light
+Flow,Fusion Light,M,24.45,20.89,flow/fusion-light
+Flow,Fusion Light,ML,26.3,22.47,flow/fusion-light
+Flow,Future 2,XS,23.9,20.75,flow/future-2
+Flow,Future 2,S,25.3,21.97,flow/future-2
+Flow,Future 2,M,27.5,23.88,flow/future-2
+Flow,Future 2,L,29.2,25.18,flow/future-2
+Flow,Mullet 2,13,13,10.82,flow/mullet-2
+Flow,Mullet 2,15,15,12.49,flow/mullet-2
+Flow,Mullet 2,17.5,17.5,14.56,flow/mullet-2
+Flow,Mullet 2,20,20,16.58,flow/mullet-2
+Flow,Mullet 2,23,23,19.08,flow/mullet-2
+Flow,Mullet 2,26,26,21.65,flow/mullet-2
+Flow,MulletX,13,13,10.86,flow/mulletx
+Flow,MulletX,15,15,12.63,flow/mulletx
+Flow,MulletX,17.5,17.5,14.62,flow/mulletx
+Flow,MulletX,20.5,20.5,17.14,flow/mulletx
+Flow,MulletX,23.5,23.5,19.63,flow/mulletx
+Flow,Mystic,S,22.7,19.29,flow/mystic
+Flow,Mystic Plus,XS,21,17.89,flow/mystic-plus
+Flow,Mystic Plus,S,22.7,19.43,flow/mystic-plus
+Flow,Mystic Plus,M,24.5,20.51,flow/mystic-plus
+Flow,Mystic Plus,L,26.5,22.12,flow/mystic-plus
+Flow,Panorama 2,32,32.5,27.85,flow/panorama-2
+Flow,Panorama 2,39,38.5,33.15,flow/panorama-2
+Flow,Panorama 2,41,41.15,35.3,flow/panorama-2
+Flow,Spectra 2,XS,20.35,17.18,flow/spectra-2
+Flow,Spectra 2,S,22.2,18.53,flow/spectra-2
+Flow,Spectra 2,M,23.9,19.94,flow/spectra-2
+Flow,Spectra 2,ML,24.9,21.02,flow/spectra-2
+Flow,Spectra 2,L,25.8,21.53,flow/spectra-2
+Flow,Spectra 2,XL,26.5,23.39,flow/spectra-2
+Flow,XCRacer 2,S,21.75,18.63,flow/xcracer-2
+Flow,XCRacer 2,M,23.25,19.77,flow/xcracer-2
+Flow,XCRacer 2,ML,24.75,21.2,flow/xcracer-2
+Flow,XCRacer 2,L,26.55,22.74,flow/xcracer-2
+Flow,Yoti 3,15,15,13.03,flow/yoti-3
+Flow,Yoti 3,17,17,14.68,flow/yoti-3
+Flow,Yoti 3,19,19.05,16.59,flow/yoti-3
+Flow,Yoti 3,21,21,18.33,flow/yoti-3
+Flow,Yoti 3 Light,15,15,13.03,flow/yoti-3-light
+Flow,Yoti 3 Light,17,17,14.68,flow/yoti-3-light
+Flow,Yoti 3 Light,19,19.05,16.59,flow/yoti-3-light
+Flow,Yoti 3 Light,21,21,18.33,flow/yoti-3-light
+GIN,Avid,XXS,20.54,17.48,gin/avid
+GIN,Avid,XS,22.1,18.81,gin/avid
+GIN,Avid,S,23.99,20.43,gin/avid
+GIN,Avid,M,25.96,22.1,gin/avid
+GIN,Avid,L,28.07,23.89,gin/avid
+GIN,Bandit 2,XXS,20.99,18,gin/bandit-2
+GIN,Bandit 2,XS,22.29,19.11,gin/bandit-2
+GIN,Bandit 2,S,24.29,20.83,gin/bandit-2
+GIN,Bandit 2,M,26.38,22.63,gin/bandit-2
+GIN,Bandit 2,L,28.48,24.43,gin/bandit-2
+GIN,Bolero 8,XXS,22.59,19.37,gin/bolero-8
+GIN,Bolero 8,XS,24.37,20.89,gin/bolero-8
+GIN,Bolero 8,S,26.28,22.53,gin/bolero-8
+GIN,Bolero 8,M,28.52,24.45,gin/bolero-8
+GIN,Bolero 8,L,31.44,26.95,gin/bolero-8
+GIN,Bonanza 3,XXS,19.53,16.58,gin/bonanza-3
+GIN,Bonanza 3,XS,21.2,17.99,gin/bonanza-3
+GIN,Bonanza 3,S,23,19.52,gin/bonanza-3
+GIN,Bonanza 3,M,24.88,21.11,gin/bonanza-3
+GIN,Bonanza 3,L,26.9,22.83,gin/bonanza-3
+GIN,Boomerang 12,S,21.5,18.17,gin/boomerang-12
+GIN,Boomerang 12,SM,22.41,18.94,gin/boomerang-12
+GIN,Boomerang 12,M,23.33,19.72,gin/boomerang-12
+GIN,Boomerang 12,ML,24.3,20.54,gin/boomerang-12
+GIN,Boomerang 12,L,25.92,21.9,gin/boomerang-12
+GIN,Boomerang 12,XL,27.41,23.16,gin/boomerang-12
+GIN,Calypso 2,XXS,20.99,18.05,gin/calypso-2
+GIN,Calypso 2,XS,22.43,19.29,gin/calypso-2
+GIN,Calypso 2,S,24.42,21,gin/calypso-2
+GIN,Calypso 2,M,26.5,22.79,gin/calypso-2
+GIN,Calypso 2,L,28.66,24.65,gin/calypso-2
+GIN,Camino 2,XXS,19.53,16.58,gin/camino-2
+GIN,Camino 2,XS,21.2,17.99,gin/camino-2
+GIN,Camino 2,S,23,19.52,gin/camino-2
+GIN,Camino 2,M,24.9,21.11,gin/camino-2
+GIN,Camino 2,L,26.9,22.83,gin/camino-2
+GIN,Elise,XXS,20.7,17.98,gin/elise
+GIN,Elise,XS,22.31,19.21,gin/elise
+GIN,Elise,S,24.22,20.96,gin/elise
+GIN,Elise,M,26.45,22.4,gin/elise
+GIN,Elise,L,28.5,24.57,gin/elise
+GIN,Evora,XXS,21.54,18.53,gin/evora
+GIN,Evora,XS,23.45,20.17,gin/evora
+GIN,Evora,S,25.45,21.9,gin/evora
+GIN,Evora,M,27.53,23.68,gin/evora
+GIN,Evora,L,29.68,25.53,gin/evora
+GIN,Evora,XL,31.92,27.45,gin/evora
+GIN,Explorer 3,XXS,20.8,17.82,gin/explorer-3
+GIN,Explorer 3,XS,22.34,19.14,gin/explorer-3
+GIN,Explorer 3,S,24,20.56,gin/explorer-3
+GIN,Explorer 3,M,26,22.28,gin/explorer-3
+GIN,Explorer 3,L,27.99,23.98,gin/explorer-3
+GIN,Fuse 4,37,37,31.34,gin/fuse-4
+GIN,Fuse 4,41,41.15,34.86,gin/fuse-4
+GIN,Fuse 4,44,43.97,37.27,gin/fuse-4
+GIN,Fuse mini,32,32,27.52,gin/fuse-mini
+GIN,Fuse mini,35,35,30.1,gin/fuse-mini
+GIN,Griffin,14,14,12.15,gin/griffin
+GIN,Griffin,16,16,13.89,gin/griffin
+GIN,Griffin,18,18,15.62,gin/griffin
+GIN,GTO 3,XXS,19.75,16.49,gin/gto-3
+GIN,GTO 3,XS,21.2,17.84,gin/gto-3
+GIN,GTO 3,S,22.77,19.21,gin/gto-3
+GIN,GTO 3,M,24.39,20.38,gin/gto-3
+GIN,GTO 3,L,26.1,21.62,gin/gto-3
+GIN,GTO 3,XL,27.9,23.16,gin/gto-3
+GIN,Leopard,XS,20.5,17.56,gin/leopard
+GIN,Leopard,S,22.32,19.14,gin/leopard
+GIN,Leopard,M,24.22,20.8,gin/leopard
+GIN,Leopard,L,26.7,22.93,gin/leopard
+GIN,Puma,XS,20.5,17.56,gin/puma
+GIN,Puma,S,22.32,19.14,gin/puma
+GIN,Yeti 6,21,20.8,17.85,gin/yeti-6
+GIN,Yeti 6,23,22.8,19.57,gin/yeti-6
+GIN,Yeti 6,25,24.8,21.28,gin/yeti-6
+GIN,Yeti 6,27,26.8,23,gin/yeti-6
+GIN,Yeti tandem 3,37,37,31.26,gin/yeti-tandem-3
+GIN,Yeti tandem 3,41,40.95,34.6,gin/yeti-tandem-3
+MAC PARA,Aravis,17,16.83,14.85,macpara/aravis
+MAC PARA,Aravis,19,18.85,16.63,macpara/aravis
+MAC PARA,Aravis,21,20.76,18.31,macpara/aravis
+MAC PARA,Aravis,23,22.76,20.08,macpara/aravis
+MAC PARA,Aravis,25,25.33,22.35,macpara/aravis
+MAC PARA,Aravis,28,28.04,24.74,macpara/aravis
+MAC PARA,Eden 8,21,20.97,17.05,macpara/eden-8
+MAC PARA,Eden 8,23,23.45,19.07,macpara/eden-8
+MAC PARA,Eden 8,26,25.53,20.76,macpara/eden-8
+MAC PARA,Eden 8,28,27.7,22.53,macpara/eden-8
+MAC PARA,Eden 8,30,30.25,24.6,macpara/eden-8
+MAC PARA,Eden 8,33,33.21,27.01,macpara/eden-8
+MAC PARA,Elan 3,22,22.16,19.36,macpara/elan-3
+MAC PARA,Elan 3,24,23.68,20.69,macpara/elan-3
+MAC PARA,Elan 3,26,25.79,22.52,macpara/elan-3
+MAC PARA,Elan 3,28,27.98,24.44,macpara/elan-3
+MAC PARA,Elan 3,30,30.26,26.43,macpara/elan-3
+MAC PARA,Elan 3,33,33.24,29.04,macpara/elan-3
+MAC PARA,Elixir,22,21.92,17.35,macpara/elixir
+MAC PARA,Elixir,24,24.06,19.04,macpara/elixir
+MAC PARA,Elixir,26,26.05,20.61,macpara/elixir
+MAC PARA,Elixir,29,28.9,22.87,macpara/elixir
+MAC PARA,Illusion 2,22,21.68,19.1,macpara/illusion-2
+MAC PARA,Illusion 2,24,23.7,20.87,macpara/illusion-2
+MAC PARA,Illusion 2,26,25.8,22.71,macpara/illusion-2
+MAC PARA,Illusion 2,28,28,24.66,macpara/illusion-2
+MAC PARA,Illusion 2,30,30.58,26.93,macpara/illusion-2
+MAC PARA,Illusion 2,33,33.57,29.57,macpara/illusion-2
+MAC PARA,Magus,22,22.35,17.69,macpara/magus
+MAC PARA,Magus,24,24.25,19.2,macpara/magus
+MAC PARA,Magus,26,26.48,20.97,macpara/magus
+MAC PARA,Muse 5,22,22.46,19.94,macpara/muse-5
+MAC PARA,Muse 5,25,24.55,21.79,macpara/muse-5
+MAC PARA,Muse 5,27,26.73,23.73,macpara/muse-5
+MAC PARA,Muse 5,29,29,25.75,macpara/muse-5
+MAC PARA,Muse 5,31,31.37,27.85,macpara/muse-5
+MAC PARA,Muse 5,34,34.45,30.59,macpara/muse-5
+MAC PARA,Pasha 7,39,39.35,34.19,macpara/pasha-7
+MAC PARA,Pasha 7,42,42.7,37.1,macpara/pasha-7
+MAC PARA,Progress 2,23,23.14,20.7,macpara/progress-2
+MAC PARA,Progress 2,25,25.2,22.54,macpara/progress-2
+MAC PARA,Progress 2,27,27.34,24.46,macpara/progress-2
+MAC PARA,Progress 2,30,29.86,26.71,macpara/progress-2
+MAC PARA,Progress 2,33,33.69,30.14,macpara/progress-2
+MAC PARA,Verve,21,20.73,17.72,macpara/verve
+MAC PARA,Verve,23,22.84,19.53,macpara/verve
+MAC PARA,Verve,25,25.31,21.64,macpara/verve
+MAC PARA,Verve,27,27.38,23.41,macpara/verve
+MAC PARA,Verve,30,30.63,26.18,macpara/verve
+Niviuk,Artik 7 P,20,20.3,17.31,niviuk/artik-7-p
+Niviuk,Artik 7 P,22,21.8,18.59,niviuk/artik-7-p
+Niviuk,Artik 7 P,23,23,19.61,niviuk/artik-7-p
+Niviuk,Artik 7 P,24,24.5,20.89,niviuk/artik-7-p
+Niviuk,Artik 7 P,26,26,22.17,niviuk/artik-7-p
+Niviuk,Artik 7 P,28,27.5,23.45,niviuk/artik-7-p
+Niviuk,Artik R2,20,19.6,16.76,niviuk/artik-r-2
+Niviuk,Artik R2,21,21,17.97,niviuk/artik-r-2
+Niviuk,Artik R2,23,22.5,19.26,niviuk/artik-r-2
+Niviuk,Artik R2,24,24,20.54,niviuk/artik-r-2
+Niviuk,Artik R2,25,25.5,21.83,niviuk/artik-r-2
+Niviuk,Artik R2,27,27,23.11,niviuk/artik-r-2
+Niviuk,BI ROLLER 2,30,30.5,26.83,niviuk/bi-roller-2
+Niviuk,BI ROLLER 2,34,34,29.91,niviuk/bi-roller-2
+Niviuk,Bi Skin 2 P,31,31,26.17,niviuk/bi-skin-2-p
+Niviuk,Hiko,20,20.5,17.51,niviuk/hiko
+Niviuk,Hiko,22,21.8,18.62,niviuk/hiko
+Niviuk,Hiko,24,23.8,20.33,niviuk/hiko
+Niviuk,Hiko,26,25.8,22.04,niviuk/hiko
+Niviuk,Hiko,28,27.8,23.75,niviuk/hiko
+Niviuk,Hiko,30,30,25.63,niviuk/hiko
+Niviuk,Hiko P,20,20.5,17.51,niviuk/hiko-p
+Niviuk,Hiko P,22,21.8,18.62,niviuk/hiko-p
+Niviuk,Hiko P,24,23.8,20.33,niviuk/hiko-p
+Niviuk,Hiko P,26,25.8,22.04,niviuk/hiko-p
+Niviuk,Hiko P,28,27.8,23.75,niviuk/hiko-p
+Niviuk,Hook 6,20,20,17.15,db 2026-01
+Niviuk,Hook 6,22,22,18.87,db 2026-01
+Niviuk,Hook 6,24,24,20.59,db 2026-01
+Niviuk,Hook 6,26,26,22.3,db 2026-01
+Niviuk,Hook 6,28,28,24.02,db 2026-01
+Niviuk,Hook 6,31,31,26.59,db 2026-01
+Niviuk,Hook 6 P,20,20,17.15,db 2026-01
+Niviuk,Hook 6 P,22,22,18.87,db 2026-01
+Niviuk,Hook 6 P,24,24,20.59,db 2026-01
+Niviuk,Hook 6 P,26,26,22.3,db 2026-01
+Niviuk,Hook 6 P,28,28,24.02,db 2026-01
+Niviuk,Hook 7,20,20,16.81,niviuk/hook-7
+Niviuk,Hook 7,22,22,18.49,niviuk/hook-7
+Niviuk,Hook 7,24,24,20.17,niviuk/hook-7
+Niviuk,Hook 7,26,26,21.86,niviuk/hook-7
+Niviuk,Hook 7,28,28,23.54,niviuk/hook-7
+Niviuk,Hook 7,31,31,26.06,niviuk/hook-7
+Niviuk,Hook 7 P,20,20,16.81,niviuk/hook-7-p
+Niviuk,Hook 7 P,22,22,18.49,niviuk/hook-7-p
+Niviuk,Hook 7 P,24,24,20.17,niviuk/hook-7-p
+Niviuk,Hook 7 P,26,26,21.86,niviuk/hook-7-p
+Niviuk,Hook 7 P,28,28,23.54,niviuk/hook-7-p
+Niviuk,Icepeak X-One,20,20,17.07,niviuk/icepeak-x-one
+Niviuk,Icepeak X-One,22,21.7,18.52,niviuk/icepeak-x-one
+Niviuk,Icepeak X-One,24,23,19.63,niviuk/icepeak-x-one
+Niviuk,Icepeak X-One,25,24.6,20.99,niviuk/icepeak-x-one
+Niviuk,Icepeak X-One,26,26.4,22.53,niviuk/icepeak-x-one
+Niviuk,Ikuma 3,20,19.8,16.87,niviuk/ikuma-3
+Niviuk,Ikuma 3,22,21.8,18.58,niviuk/ikuma-3
+Niviuk,Ikuma 3,24,23.8,20.28,niviuk/ikuma-3
+Niviuk,Ikuma 3,26,25.8,21.99,niviuk/ikuma-3
+Niviuk,Ikuma 3,28,27.8,23.69,niviuk/ikuma-3
+Niviuk,Ikuma 3,30,29.8,25.39,niviuk/ikuma-3
+Niviuk,Ikuma 3 P,20,19.8,16.87,niviuk/ikuma-3-p
+Niviuk,Ikuma 3 P,22,21.8,18.58,niviuk/ikuma-3-p
+Niviuk,Ikuma 3 P,24,23.8,20.28,niviuk/ikuma-3-p
+Niviuk,Ikuma 3 P,26,25.8,21.99,niviuk/ikuma-3-p
+Niviuk,Ikuma 3 P,28,27.8,23.69,niviuk/ikuma-3-p
+Niviuk,Jester,14,14,11.91,niviuk/jester
+Niviuk,Jester,16,16,13.62,niviuk/jester
+Niviuk,Jester,18,18,15.32,niviuk/jester
+Niviuk,Jester,21,21,17.87,niviuk/jester
+Niviuk,Jester,24,24,20.42,niviuk/jester
+Niviuk,Klimber 3 P,20,20.3,17.3,niviuk/klimber-3-p
+Niviuk,Klimber 3 P,21,21.5,18.3,niviuk/klimber-3-p
+Niviuk,Klimber 3 P,23,23,19.6,niviuk/klimber-3-p
+Niviuk,Kode 2 P,12,12.5,11.17,niviuk/kode-2-p
+Niviuk,Kode 2 P,14,14,12.54,niviuk/kode-2-p
+Niviuk,Kode 2 P,16,16,14.36,niviuk/kode-2-p
+Niviuk,Kode 2 P,18,18,16.02,niviuk/kode-2-p
+Niviuk,Kode 2 P,20,20,17.68,niviuk/kode-2-p
+Niviuk,Kode 2 P,22,22,19.45,niviuk/kode-2-p
+Niviuk,Kode 2 P,24,24,21.22,niviuk/kode-2-p
+Niviuk,Kode 2 P,26,26,23,niviuk/kode-2-p
+Niviuk,Koyot 6,20,20,17.29,niviuk/koyot-6
+Niviuk,Koyot 6,22,22,19,niviuk/koyot-6
+Niviuk,Koyot 6,24,24,20.74,niviuk/koyot-6
+Niviuk,Koyot 6,26,26,22.47,niviuk/koyot-6
+Niviuk,Koyot 6,28,28,24.2,niviuk/koyot-6
+Niviuk,Koyot 6,30,30,25.9,niviuk/koyot-6
+Niviuk,Koyot 6 P,20,20,17.29,niviuk/koyot-6-p
+Niviuk,Koyot 6 P,22,22,19,niviuk/koyot-6-p
+Niviuk,Koyot 6 P,24,24,20.74,niviuk/koyot-6-p
+Niviuk,Koyot 6 P,26,26,22.47,niviuk/koyot-6-p
+Niviuk,Koyot 6 P,28,28,24.2,niviuk/koyot-6-p
+Niviuk,PEAK 6,21,20.5,17.55,db 2026-01
+Niviuk,PEAK 6,22,22,18.83,db 2026-01
+Niviuk,PEAK 6,24,23.7,20.29,db 2026-01
+Niviuk,PEAK 6,26,26,21.83,db 2026-01
+Niviuk,Peak 7,19,19.7,16.73,niviuk/peak-7
+Niviuk,Peak 7,21,21,17.84,niviuk/peak-7
+Niviuk,Peak 7,23,22.5,19.11,niviuk/peak-7
+Niviuk,Peak 7,24,24,20.38,niviuk/peak-7
+Niviuk,Peak 7,26,26,22.08,niviuk/peak-7
+Niviuk,Skin 4 P,14,14,11.84,niviuk/skin-4-p
+Niviuk,Skin 4 P,16,16,13.53,niviuk/skin-4-p
+Niviuk,Skin 4 P,18,18,15.22,niviuk/skin-4-p
+Niviuk,Skin 4 P,20,20,16.91,niviuk/skin-4-p
+Niviuk,Takoo 6,38,38,32.27,niviuk/takoo-6
+Niviuk,Takoo 6,41,41,34.82,niviuk/takoo-6
+Niviuk,Takoo 6,44,44,37.37,niviuk/takoo-6
+Niviuk,Target,20,20,17.58,niviuk/target
+Niviuk,Target,22,22,19.34,niviuk/target
+Niviuk,Target,24,24,21.09,niviuk/target
+Niviuk,Target,26,26,22.85,niviuk/target
+Niviuk,Target,28,28,24.61,niviuk/target
+Niviuk,Target,30,30,26.37,niviuk/target
+Niviuk,WILKO,22,22,19.15,db 2026-01
+Niviuk,WILKO,24,24,20.9,db 2026-01
+Niviuk,WILKO,26,26,22.64,db 2026-01
+Niviuk,WILKO,28,28,24.38,db 2026-01
+Niviuk,WILKO,31,31,26.99,db 2026-01
+NOVA,AONIC 2,XXXS,19.99,16.87,nova/aonic-2
+NOVA,AONIC 2,XXS,22.42,18.92,nova/aonic-2
+NOVA,AONIC 2,XS,24.76,20.89,nova/aonic-2
+NOVA,AONIC 2,S,27.01,22.79,nova/aonic-2
+NOVA,AONIC 2,M,29.19,24.62,nova/aonic-2
+NOVA,AONIC 2,L,32.59,27.49,nova/aonic-2
+NOVA,BANTAM 2,12,14.4,12.1,nova/bantam-2
+NOVA,BANTAM 2,14,16.2,14,nova/bantam-2
+NOVA,BION 3,L,40.68,34.5,nova/bion-3
+NOVA,CODEX,XXS,20,16.69,nova/codex
+NOVA,CODEX,XS,22.09,18.37,nova/codex
+NOVA,CODEX,S,23.78,20.37,nova/codex
+NOVA,CODEX,M,25.21,21.61,nova/codex
+NOVA,CODEX,L,27.15,23.28,nova/codex
+NOVA,DOUBLESKIN 2,16,19.16,16.49,nova/doubleskin-2
+NOVA,DOUBLESKIN 2,19,21.66,18.64,nova/doubleskin-2
+NOVA,DOUBLESKIN 2,21,24.25,20.87,nova/doubleskin-2
+NOVA,DOUBLESKIN 2,23,26.75,23.02,nova/doubleskin-2
+NOVA,GLITCH,13,12.98,11.21,nova/glitch
+NOVA,GLITCH,14.5,14.48,12.5,nova/glitch
+NOVA,GLITCH,16,15.98,13.8,nova/glitch
+NOVA,GLITCH,18,17.98,15.52,nova/glitch
+NOVA,GLITCH,20,19.98,17.24,nova/glitch
+NOVA,GLITCH,22,21.97,18.97,nova/glitch
+NOVA,ION 7 Light,XXXS,19.3,16.5,nova/ion-7-light
+NOVA,ION 7 Light,XXS,21.4,18.3,nova/ion-7-light
+NOVA,ION 7 Light,XS,23.6,20.2,nova/ion-7-light
+NOVA,ION 7 Light,S,26,22.2,nova/ion-7-light
+NOVA,ION 7 Light,M,28.4,24.3,nova/ion-7-light
+NOVA,ION 7 Light,L,30.8,26.3,nova/ion-7-light
+NOVA,MENTOR 7,XS,23.36,19.8,nova/mentor-7
+NOVA,MENTOR 7,S,25.69,21.77,nova/mentor-7
+NOVA,MENTOR 7,M,27.99,23.72,nova/mentor-7
+NOVA,MENTOR 7 Light,XXS,21.12,17.9,nova/mentor-7-light
+NOVA,MENTOR 7 Light,XS,23.36,19.8,nova/mentor-7-light
+NOVA,MENTOR 7 Light,S,25.69,21.77,nova/mentor-7-light
+NOVA,MENTOR 7 Light,M,27.99,23.72,nova/mentor-7-light
+NOVA,MENTOR 7 Light,L,30.33,25.7,nova/mentor-7-light
+NOVA,NEXO,XXS,19.61,16.7,nova/nexo
+NOVA,NEXO,XS,21.02,17.9,nova/nexo
+NOVA,NEXO,S,22.9,19.5,nova/nexo
+NOVA,NEXO,M,24.9,21.2,nova/nexo
+NOVA,NEXO,L,26.99,22.98,nova/nexo
+NOVA,NEXO,XL,29.95,25.5,nova/nexo
+NOVA,NIVO,XXS,19.91,16.79,nova/nivo
+NOVA,NIVO,XS,21.5,18.13,nova/nivo
+NOVA,NIVO,S,23.7,19.98,nova/nivo
+NOVA,NIVO,M,26,21.92,nova/nivo
+NOVA,NIVO,L,28.34,23.89,nova/nivo
+NOVA,NIVO,XL,31.49,26.55,nova/nivo
+NOVA,VORTEX,XXXS,18.24,15.5,nova/vortex
+NOVA,VORTEX,XXS,19.99,16.99,nova/vortex
+NOVA,VORTEX,XS,22.09,18.77,nova/vortex
+NOVA,VORTEX,S,23.78,20.22,nova/vortex
+NOVA,VORTEX,M,25.99,22.08,nova/vortex
+NOVA,XENON 3,XS,20.36,17.21,nova/xenon-3
+NOVA,XENON 3,S,21.89,18.52,nova/xenon-3
+NOVA,XENON 3,M,23.49,19.72,nova/xenon-3
+NOVA,XENON 3,L,25.09,21.07,nova/xenon-3
+Ozone,Alpina 4,XS,19.3,16.4,db 2026-01
+Ozone,Alpina 4,S,21.7,18.4,db 2026-01
+Ozone,Alpina 4,MS,23.1,19.6,db 2026-01
+Ozone,Alpina 4,ML,24.4,20.7,db 2026-01
+Ozone,Alpina 4,L,25.7,21.8,db 2026-01
+Ozone,Alpina 4 GT,XS,19.3,16.4,ozone/alpina-4-gt
+Ozone,Alpina 4 GT,S,21.7,18.4,ozone/alpina-4-gt
+Ozone,Alpina 4 GT,MS,23.1,19.6,ozone/alpina-4-gt
+Ozone,Alpina 4 GT,ML,24.4,20.7,ozone/alpina-4-gt
+Ozone,Alpina 4 GT,L,25.7,21.8,ozone/alpina-4-gt
+Ozone,Alpina 4 GT,XL,27.6,23.4,ozone/alpina-4-gt
+Ozone,Alpina 5,XS,19.3,16.4,ozone/alpina-5
+Ozone,Alpina 5,S,21.1,17.9,ozone/alpina-5
+Ozone,Alpina 5,MS,22.8,19.4,ozone/alpina-5
+Ozone,Alpina 5,ML,24.4,20.7,ozone/alpina-5
+Ozone,Alpina 5,L,25.9,22.04,ozone/alpina-5
+Ozone,Alpina 5,XL,27.8,23.7,ozone/alpina-5
+Ozone,Alta,XXS,20.16,16.82,ozone/alta-gt
+Ozone,Alta,XS,22.16,18.49,ozone/alta-gt
+Ozone,Alta,S,24.24,20.23,ozone/alta-gt
+Ozone,Alta,M,26.41,22.04,ozone/alta-gt
+Ozone,Alta,L,28.7,23.94,ozone/alta-gt
+Ozone,Alta,XL,31.2,26,ozone/alta-gt
+Ozone,Buzz Z7,XS,22.1,18.6,ozone/buzz-z7
+Ozone,Buzz Z7,S,24.1,20.3,ozone/buzz-z7
+Ozone,Buzz Z7,MS,25.7,21.6,ozone/buzz-z7
+Ozone,Buzz Z7,ML,27.3,23,ozone/buzz-z7
+Ozone,Buzz Z7,L,29,24.4,ozone/buzz-z7
+Ozone,Buzz Z7,XL,31.2,26.3,ozone/buzz-z7
+Ozone,Delta 5,XS,19.3,16.4,ozone/delta-5
+Ozone,Delta 5,S,21.1,17.9,ozone/delta-5
+Ozone,Delta 5,MS,22.8,19.4,ozone/delta-5
+Ozone,Delta 5,ML,24.4,20.7,ozone/delta-5
+Ozone,Delta 5,L,25.9,22.04,ozone/delta-5
+Ozone,Delta 5,XL,27.8,23.7,ozone/delta-5
+Ozone,Delta4,XS,19.3,16.4,db 2026-01
+Ozone,Delta4,S,21.7,18.4,db 2026-01
+Ozone,Delta4,MS,23.1,19.6,db 2026-01
+Ozone,Delta4,ML,24.4,20.7,db 2026-01
+Ozone,Delta4,L,25.7,21.8,db 2026-01
+Ozone,Delta4,XL,27.6,23.4,db 2026-01
+Ozone,Enzo 3,XXS,19.1,16.2,ozone/enzo-3
+Ozone,Enzo 3,XS,20.3,17.2,ozone/enzo-3
+Ozone,Enzo 3,S,22,18.6,ozone/enzo-3
+Ozone,Enzo 3,M,23.7,20.1,ozone/enzo-3
+Ozone,Enzo 3,L,25.7,21.7,ozone/enzo-3
+Ozone,Enzo 3,XL,26.7,22.6,ozone/enzo-3
+Ozone,Geo 7,XS,22.2,18.7,ozone/geo-7
+Ozone,Geo 7,S,24.1,20.3,ozone/geo-7
+Ozone,Geo 7,MS,25.8,21.8,ozone/geo-7
+Ozone,Geo 7,ML,27.3,23,ozone/geo-7
+Ozone,Geo 7,L,29,24.5,ozone/geo-7
+Ozone,Lyght,XS,19.1,16.1,ozone/lyght
+Ozone,Lyght,S,20.7,17.4,ozone/lyght
+Ozone,Lyght,MS,22.3,18.9,ozone/lyght
+Ozone,Lyght,ML,23.9,20.2,ozone/lyght
+Ozone,Lyght,L,25.5,21.5,ozone/lyght
+Ozone,Magnum4,38,38.1,31.9,ozone/magnum-4
+Ozone,Magnum4,41,41.1,34.4,ozone/magnum-4
+Ozone,Magnum4,44,44.1,37,ozone/magnum-4
+Ozone,Moxie,XXS,20.4,17.24,ozone/moxie
+Ozone,Moxie,XS,22.4,18.93,ozone/moxie
+Ozone,Moxie,S,24.33,20.56,ozone/moxie
+Ozone,Moxie,M,26.47,22.37,ozone/moxie
+Ozone,Moxie,L,28.76,24.3,ozone/moxie
+Ozone,Moxie,XL,31.3,26.4,ozone/moxie
+Ozone,Photon,XS,19.1,16.1,ozone/photon
+Ozone,Photon,S,20.7,17.4,ozone/photon
+Ozone,Photon,MS,22.3,18.9,ozone/photon
+Ozone,Photon,ML,23.9,20.2,ozone/photon
+Ozone,Photon,L,25.5,21.5,ozone/photon
+Ozone,Photon,XL,27.3,23.1,ozone/photon
+Ozone,Roadrunner,14,14,12.1,ozone/roadrunner
+Ozone,Rush 6,XS,20.05,17,ozone/rush-6
+Ozone,Rush 6,S,22.54,19.11,ozone/rush-6
+Ozone,Rush 6,MS,24.04,20.38,ozone/rush-6
+Ozone,Rush 6,ML,25.38,21.52,ozone/rush-6
+Ozone,Rush 6,L,26.7,22.64,ozone/rush-6
+Ozone,Rush 6,XL,28.67,24.31,ozone/rush-6
+Ozone,Session,15,15.3,13,ozone/session
+Ozone,Session,16,16.3,13.9,ozone/session
+Ozone,Session,17,17.3,14.7,ozone/session
+Ozone,Swift 6,XS,20.05,17,ozone/swift-6
+Ozone,Swift 6,S,22.54,19.11,ozone/swift-6
+Ozone,Swift 6,MS,24.04,20.38,ozone/swift-6
+Ozone,Swift 6,ML,25.38,21.52,ozone/swift-6
+Ozone,Swift 6,L,26.7,22.64,ozone/swift-6
+Ozone,Swiftmax 2,41,41,34.6,ozone/swiftmax-2
+Ozone,Ultralite 5,13,12.9,11.4,ozone/ultralite-5
+Ozone,Ultralite 5,15,14.9,13.1,ozone/ultralite-5
+Ozone,Ultralite 5,17,16.9,14.7,ozone/ultralite-5
+Ozone,Ultralite 5,19,18.9,16.5,ozone/ultralite-5
+Ozone,Ultralite 5,21,20.8,18.1,ozone/ultralite-5
+Ozone,Ultralite 5,23,22.8,19.9,ozone/ultralite-5
+Ozone,Ultralite 5,25,25.1,21.9,ozone/ultralite-5
+Ozone,Vibe GT,XXS,19.3,16.23,ozone/vibe-gt
+Ozone,Vibe GT,XS,21.04,17.69,ozone/vibe-gt
+Ozone,Vibe GT,S,23.22,19.53,ozone/vibe-gt
+Ozone,Vibe GT,MS,24.75,20.81,ozone/vibe-gt
+Ozone,Vibe GT,ML,26.32,22.13,ozone/vibe-gt
+Ozone,Vibe GT,L,27.75,23.33,ozone/vibe-gt
+Ozone,Vibe GT,XL,29.9,25.14,ozone/vibe-gt
+Ozone,Wisp 2,37,37.1,31.3,ozone/wisp-2
+Ozone,Zeno 2,XS,19.4,16.3,ozone/zeno-2
+Ozone,Zeno 2,S,21,17.7,ozone/zeno-2
+Ozone,Zeno 2,MS,22.5,18.9,ozone/zeno-2
+Ozone,Zeno 2,ML,24.1,20.3,ozone/zeno-2
+Ozone,Zeno 2,L,26.5,22.2,ozone/zeno-2
+Ozone,Zeolite 2,XS,18.9,15.9,ozone/zeolite-2
+Ozone,Zeolite 2,S,20.4,17.2,ozone/zeolite-2
+Ozone,Zeolite 2,MS,22,18.5,ozone/zeolite-2
+Ozone,Zeolite 2,ML,23.5,19.8,ozone/zeolite-2
+Ozone,Zeolite 2 GT,XS,18.9,15.9,ozone/zeolite-2-gt
+Ozone,Zeolite 2 GT,S,20.4,17.2,ozone/zeolite-2-gt
+Ozone,Zeolite 2 GT,MS,22,18.5,ozone/zeolite-2-gt
+Ozone,Zeolite 2 GT,ML,23.5,19.8,ozone/zeolite-2-gt
+Ozone,Zeolite 2 GT,L,25.1,21.1,ozone/zeolite-2-gt
+PHI,ALLEGRO,19,22.11,18.91,phi/allegro
+PHI,ALLEGRO,20,23.85,20.35,phi/allegro
+PHI,ALLEGRO,21,25.02,21.35,phi/allegro
+PHI,ALLEGRO,22,26.23,22.38,phi/allegro
+PHI,ALLEGRO,24,28.62,24.43,phi/allegro
+PHI,ALLEGRO light,17,20.4,17.49,phi/allegro-light
+PHI,ALLEGRO light,19,22.11,18.91,phi/allegro-light
+PHI,ALLEGRO light,20,23.85,20.4,phi/allegro-light
+PHI,ALLEGRO light,21,25.02,21.4,phi/allegro-light
+PHI,ALLEGRO light,22,26.23,22.44,phi/allegro-light
+PHI,ALLEGRO light,24,28.62,24.48,phi/allegro-light
+PHI,BEAT 2,18,20.8,17.74,phi/beat-2
+PHI,BEAT 2,20,23.11,19.72,phi/beat-2
+PHI,BEAT 2,22,25.48,21.73,phi/beat-2
+PHI,BEAT 2,23,26.7,22.77,phi/beat-2
+PHI,BEAT 2,24,27.9,23.79,phi/beat-2
+PHI,BEAT 2,26,30.37,25.89,phi/beat-2
+PHI,BEAT 2 light (NT),18,20.8,17.74,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),20,23.11,19.72,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),22,25.48,21.73,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),23,26.7,22.77,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),24,27.9,23.79,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),26,30.37,25.89,phi/beat-2-light-nt
+PHI,BEAT 2 light (NT),28,32.71,27.89,phi/beat-2-light-nt
+PHI,C RONDO,190,35.38,29.97,phi/c-rondo
+PHI,C RONDO,210,38.92,32.97,phi/c-rondo
+PHI,C RONDO,230,41.37,35.05,phi/c-rondo
+PHI,CONCERTO,36,41.95,35.52,phi/concerto
+PHI,FANTASIA 2,18,21.55,18.55,phi/fantasia-2
+PHI,FANTASIA 2,20,23.69,20.52,phi/fantasia-2
+PHI,FANTASIA 2,22,26.08,22.59,phi/fantasia-2
+PHI,FANTASIA 2,24,28.3,24.51,phi/fantasia-2
+PHI,FANTASIA 2,26,30.78,26.66,phi/fantasia-2
+PHI,MAESTRO 3,19,21.75,18.62,phi/maestro-3
+PHI,MAESTRO 3,21,24.12,20.65,phi/maestro-3
+PHI,MAESTRO 3,22,25.29,21.66,phi/maestro-3
+PHI,MAESTRO 3,23,26.4,22.6,phi/maestro-3
+PHI,MAESTRO 3 light,17,19.51,16.8,phi/maestro-3-light
+PHI,MAESTRO 3 light,18,20.57,17.72,phi/maestro-3-light
+PHI,MAESTRO 3 light,19,21.75,18.62,phi/maestro-3-light
+PHI,MAESTRO 3 light,21,24.12,20.65,phi/maestro-3-light
+PHI,MAESTRO 3 light,22,25.29,21.66,phi/maestro-3-light
+PHI,MAESTRO 3 light,23,26.4,22.6,phi/maestro-3-light
+PHI,MAESTRO 3 light,24,27.94,23.92,phi/maestro-3-light
+PHI,MAESTRO 3 light,25,29.53,25.29,phi/maestro-3-light
+PHI,RONDO,190,35.38,29.97,phi/rondo
+PHI,RONDO,210,38.92,32.97,phi/rondo
+PHI,RONDO,230,41.37,35.05,phi/rondo
+PHI,ROWDY,16,15.88,13.57,phi/rowdy
+PHI,ROWDY,19,18.86,16.1,phi/rowdy
+PHI,ROWDY,22,21.83,18.64,phi/rowdy
+PHI,ROWDY,25,24.81,21.19,phi/rowdy
+PHI,SCALA 2,18,20.56,17.71,phi/scala-2
+PHI,SCALA 2,19,22,18.95,phi/scala-2
+PHI,SCALA 2,20,23.45,20.2,phi/scala-2
+PHI,SCALA 2,21,24.93,21.48,phi/scala-2
+PHI,SCALA 2,23,26.39,22.73,phi/scala-2
+PHI,SCALA 2 light,18,20.56,17.71,phi/scala-2-light
+PHI,SCALA 2 light,19,22,18.95,phi/scala-2-light
+PHI,SCALA 2 light,20,23.45,20.2,phi/scala-2-light
+PHI,SOLA,18,21.55,18.55,phi/sola
+PHI,SOLA,20,23.69,20.52,phi/sola
+PHI,SOLA,22,26.08,22.59,phi/sola
+PHI,SOLA,24,28.3,24.51,phi/sola
+PHI,SOLA,26,30.78,26.66,phi/sola
+PHI,SOLA GT,18,21.55,18.55,phi/sola-gt
+PHI,SOLA GT,20,23.69,20.52,phi/sola-gt
+PHI,SOLA GT,22,26.08,22.59,phi/sola-gt
+PHI,SOLA GT,24,28.3,24.51,phi/sola-gt
+PHI,SOLA GT,26,30.78,26.66,phi/sola-gt
+PHI,SOLA UL,12,12,10.4,phi/sola-ul
+PHI,SOLA UL,14,14.03,12.15,phi/sola-ul
+PHI,SOLA UL,16,16,13.86,phi/sola-ul
+PHI,SOLA UL,19,19.03,16.49,phi/sola-ul
+PHI,SONATA 2,18,21.43,18.55,phi/sonata-2
+PHI,SONATA 2,20,23.71,20.5,phi/sonata-2
+PHI,SONATA 2,22,26.1,22.71,phi/sonata-2
+PHI,SONATA 2,24,28.32,24.64,phi/sonata-2
+PHI,SONATA 2,26,30.81,26.81,phi/sonata-2
+PHI,SYMPHONIA 3,18,21.54,18.25,phi/symphonia-3
+PHI,SYMPHONIA 3,20,23.72,20.1,phi/symphonia-3
+PHI,SYMPHONIA 3,22,26.01,22.04,phi/symphonia-3
+PHI,SYMPHONIA 3,23,27.17,23.02,phi/symphonia-3
+PHI,SYMPHONIA 3,24,28.4,24.07,phi/symphonia-3
+PHI,SYMPHONIA 3,25,29.67,25.14,phi/symphonia-3
+PHI,SYMPHONIA 3,26,31.08,26.33,phi/symphonia-3
+PHI,SYMPHONIA 3 light,18,21.54,18.25,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,20,23.72,20.1,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,22,26.01,22.04,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,23,27.17,23.02,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,24,28.4,24.07,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,25,29.67,25.14,phi/symphonia-3-light
+PHI,SYMPHONIA 3 light,26,31.08,26.33,phi/symphonia-3-light
+PHI,TENOR 2,17,20.65,17.54,phi/tenor-2
+PHI,TENOR 2,19,22.98,19.53,phi/tenor-2
+PHI,TENOR 2,21,25.34,21.53,phi/tenor-2
+PHI,TENOR 2,22,26.53,22.54,phi/tenor-2
+PHI,TENOR 2,23,27.7,23.54,phi/tenor-2
+PHI,TENOR 2,25,30.05,25.54,phi/tenor-2
+PHI,TENOR 2 light,17,20.65,17.54,phi/tenor-2-light
+PHI,TENOR 2 light,19,22.98,19.53,phi/tenor-2-light
+PHI,TENOR 2 light,21,25.34,21.53,phi/tenor-2-light
+PHI,TENOR 2 light,22,26.53,22.54,phi/tenor-2-light
+PHI,TENOR 2 light,23,27.7,23.54,phi/tenor-2-light
+PHI,TENOR 2 light,25,30.05,25.54,phi/tenor-2-light
+PHI,VIOLA 2,16,18.67,16.23,phi/viola-2
+PHI,VIOLA 2,18,20.94,18.21,phi/viola-2
+PHI,VIOLA 2,20,23.24,20.21,phi/viola-2
+PHI,VIOLA 2,22,25.5,22.19,phi/viola-2
+PHI,VIOLA 2,24,27.87,24.25,phi/viola-2
+PHI,VIOLA 2,26,30.22,26.29,phi/viola-2
+Skywalk,Arak 2,75,21.5,18.41,skywalk/arak-2
+Skywalk,Arak 2,85,23.45,20.09,skywalk/arak-2
+Skywalk,Arak 2,95,24.97,21.39,skywalk/arak-2
+Skywalk,Arak 2,105,26.54,22.73,skywalk/arak-2
+Skywalk,Arak 2,115,28.29,24.23,skywalk/arak-2
+Skywalk,Arak 2,135,30.67,26.27,skywalk/arak-2
+Skywalk,Arak Air 2,70+,20.33,17.41,skywalk/arak-air-2
+Skywalk,Arak Air 2,80+,22.44,19.22,skywalk/arak-air-2
+Skywalk,Arak Air 2,95+,24.84,21.28,skywalk/arak-air-2
+Skywalk,Arak Air 2,105+,26.4,22.61,skywalk/arak-air-2
+Skywalk,Arak Air 2,115+,28.14,24.1,skywalk/arak-air-2
+Skywalk,Chili 6,75,20.8,17.65,skywalk/chili-6
+Skywalk,Chili 6,85,22.4,19.01,skywalk/chili-6
+Skywalk,Chili 6,95,24.25,20.58,skywalk/chili-6
+Skywalk,Chili 6,105,26,22.07,skywalk/chili-6
+Skywalk,Chili 6,115,27.72,23.53,skywalk/chili-6
+Skywalk,Chili 6,125+,29.64,25.16,skywalk/chili-6
+Skywalk,Cumeo 2,75,21.1,18.09,skywalk/cumeo-2
+Skywalk,Cumeo 2,85,22.79,19.54,skywalk/cumeo-2
+Skywalk,Cumeo 2,95,24.53,21.03,skywalk/cumeo-2
+Skywalk,Cumeo 2,105,26.35,22.59,skywalk/cumeo-2
+Skywalk,Cumeo 2,115,28.23,24.2,skywalk/cumeo-2
+Skywalk,Join'T 5,200,38,32.38,skywalk/joint-5
+Skywalk,Join'T 5,220,41.2,35.11,skywalk/joint-5
+Skywalk,Join'T 5,240,44,37.49,skywalk/joint-5
+Skywalk,Masala 4,70+,19.98,17.16,skywalk/masala-4
+Skywalk,Masala 4,80+,22.46,19.29,skywalk/masala-4
+Skywalk,Masala 4,95+,25.62,22.01,skywalk/masala-4
+Skywalk,Masala 4,105+,27.28,23.43,skywalk/masala-4
+Skywalk,Masala 4,120,29,24.91,skywalk/masala-4
+Skywalk,Mescal 7,75,21.7,18.37,skywalk/mescal-7
+Skywalk,Mescal 7,85,23.68,20.05,skywalk/mescal-7
+Skywalk,Mescal 7,95,25.22,21.35,skywalk/mescal-7
+Skywalk,Mescal 7,105,26.8,22.69,skywalk/mescal-7
+Skywalk,Mescal 7,115,28.57,24.19,skywalk/mescal-7
+Skywalk,Mescal 7,135,30.97,26.22,skywalk/mescal-7
+Skywalk,Mint,75,20.26,17.29,skywalk/mint
+Skywalk,Mint,85,21.38,18.24,skywalk/mint
+Skywalk,Mint,95,22.7,19.37,skywalk/mint
+Skywalk,Mint,105,24.2,20.65,skywalk/mint
+Skywalk,Mint,115,25.67,21.9,skywalk/mint
+Skywalk,Mint,125,26.94,22.98,skywalk/mint
+Skywalk,Pace,70+,16,13.63,skywalk/pace
+Skywalk,Pace,85+,18,15.34,skywalk/pace
+Skywalk,Pace,95+,20,17.04,skywalk/pace
+Skywalk,Poison 4,95,21.86,19.06,skywalk/poison-4
+Skywalk,Poison 4,105,23,20.05,skywalk/poison-4
+Skywalk,Poison 4,115,24.16,21.06,skywalk/poison-4
+Skywalk,Poison 4,125,25.36,22.11,skywalk/poison-4
+Skywalk,Sage,75,20.26,17.29,skywalk/sage
+Skywalk,Sage,85,21.38,18.24,skywalk/sage
+Skywalk,Sage,95,22.7,19.37,skywalk/sage
+Skywalk,Sage,105,24.2,20.65,skywalk/sage
+Skywalk,Sage,115,25.67,21.9,skywalk/sage
+Skywalk,Spirit,75+,16.3,14,skywalk/spirit
+Skywalk,Spirit,85+,18.7,16,skywalk/spirit
+Skywalk,Spirit,105+,21.1,18.1,skywalk/spirit
+Skywalk,Spirit,120,23.1,19.8,skywalk/spirit
+Skywalk,Tequila 6,75,21.5,18.41,skywalk/tequila-6
+Skywalk,Tequila 6,85,23.45,20.09,skywalk/tequila-6
+Skywalk,Tequila 6,95,24.97,21.39,skywalk/tequila-6
+Skywalk,Tequila 6,105,26.54,22.73,skywalk/tequila-6
+Skywalk,Tequila 6,115,28.29,24.23,skywalk/tequila-6
+Skywalk,Tequila 6,135,30.67,26.27,skywalk/tequila-6
+Skywalk,Tonic 2,XS,16.3,14,skywalk/tonic-2
+Skywalk,Tonic 2,S,18.7,16,skywalk/tonic-2
+Skywalk,Tonic 2,M,21.1,18.1,skywalk/tonic-2
+Skywalk,X-Alps 6,75+,20.4,17.63,skywalk/x-alps-6
+Skywalk,X-Alps 6,85+,21.48,18.56,skywalk/x-alps-6
+Skywalk,X-Alps 6,95+,22.6,19.53,skywalk/x-alps-6
+Skywalk,X-Alps 6,105+,23.7,20.48,skywalk/x-alps-6
+Supair,Birdy 2,XXS,20.8,17.4,supair/birdy-2
+Supair,Birdy 2,XS,22.1,18.49,supair/birdy-2
+Supair,Birdy 2,S,24.08,20.14,supair/birdy-2
+Supair,Birdy 2,M,25.65,21.46,supair/birdy-2
+Supair,Birdy 2,ML,28.1,23.51,supair/birdy-2
+Supair,Birdy 2,L,31,25.93,supair/birdy-2
+Supair,Eiko 2,16,16,13.56,supair/eiko-2
+Supair,Eiko 2,19,19,16.1,supair/eiko-2
+Supair,Eiko 2,21,21,17.8,supair/eiko-2
+Supair,Eiko 2,23,23,19.49,supair/eiko-2
+Supair,Eiko 2,26,26,22.03,supair/eiko-2
+Supair,Eona 4,XS,22,18.34,supair/eona-4
+Supair,Eona 4,S,24.5,20.43,supair/eona-4
+Supair,Eona 4,M,27,22.51,supair/eona-4
+Supair,Eona 4,ML,29,24.18,supair/eona-4
+Supair,Eona 4,L,31.3,26.1,supair/eona-4
+Supair,Leaf 3,XS,20.5,17.22,supair/leaf-3
+Supair,Leaf 3,S,24,20.16,supair/leaf-3
+Supair,Leaf 3,M,26.7,22.43,supair/leaf-3
+Supair,Leaf 3,ML,29,24.36,supair/leaf-3
+Supair,Leaf 3,L,31,26.04,supair/leaf-3
+Supair,Leaf 3 Light,XXS,18.8,16.04,supair/leaf-3-light
+Supair,Leaf 3 Light,XS,20.5,17.22,supair/leaf-3-light
+Supair,Leaf 3 Light,S,24,20.16,supair/leaf-3-light
+Supair,Leaf 3 Light,M,26.7,22.43,supair/leaf-3-light
+Supair,Leaf 3 Light,ML,29,24.36,supair/leaf-3-light
+Supair,Savage 2,XS,20.2,17.06,supair/savage-2
+Supair,Savage 2,S,22.15,18.71,supair/savage-2
+Supair,Savage 2,MS,24.33,20.55,supair/savage-2
+Supair,Savage 2,M,26.6,22.47,supair/savage-2
+Supair,Savage 2,ML,28.9,24.41,supair/savage-2
+Supair,Sora evo,38,38,31.9,supair/sora-evo
+Supair,Sora evo,42,42,34.8,supair/sora-evo
+Supair,Sora evo,44,44,36.89,supair/sora-evo
+Supair,Step Cross,XS,21,17.54,supair/step-cross
+Supair,Step Cross,S,24,20.04,supair/step-cross
+Supair,Step Cross,M,26,21.71,supair/step-cross
+Supair,Step Cross,ML,28,23.38,supair/step-cross
+Supair,Step Cross,L,30,25.05,supair/step-cross
+Supair,Wild 2,XS,19.3,16.4,supair/wild-2
+Supair,Wild 2,S,20.7,17.58,supair/wild-2
+Supair,Wild 2,MS,21.8,18.52,supair/wild-2
+Supair,Wild 2,M,23.2,19.71,supair/wild-2
+Swing,Libra RS,XS,20,17,swing/libra-rs
+Swing,Libra RS,S,21,18,swing/libra-rs
+Swing,Libra RS,SM,22.5,19.3,swing/libra-rs
+Swing,Libra RS,ML,24.2,20.8,swing/libra-rs
+Swing,Libra RS,L,26,22.3,swing/libra-rs
+Swing,Mito 3 RS D-Lite,XS,20.5,17.5,swing/mito-3-rs-d-lite
+Swing,Mito 3 RS D-Lite,S,24,20.5,swing/mito-3-rs-d-lite
+Swing,Mito 3 RS D-Lite,SM,27,23.1,swing/mito-3-rs-d-lite
+Swing,Mito 3 RS D-Lite,ML,29,24.8,swing/mito-3-rs-d-lite
+Swing,Mito 3 RS D-Lite,L,32,27.3,swing/mito-3-rs-d-lite
+Swing,Miura 2 RS,XS,22,19,swing/miura-2-rs
+Swing,Miura 2 RS,S,24,20.8,swing/miura-2-rs
+Swing,Miura 2 RS,M,26,22.5,swing/miura-2-rs
+Swing,Miura 2 RS,L,28,24.2,swing/miura-2-rs
+Swing,Miura 2 RS,XL,31,26.8,swing/miura-2-rs
+Swing,Miura 2 RS D-Lite,XS,22,19,swing/miura-2-rs-d-lite
+Swing,Miura 2 RS D-Lite,S,24,20.8,swing/miura-2-rs-d-lite
+Swing,Miura 2 RS D-Lite,M,26,22.5,swing/miura-2-rs-d-lite
+Swing,Miura 2 RS D-Lite,L,28,24.2,swing/miura-2-rs-d-lite
+Swing,Miura 2 RS D-Lite,XL,31,26.8,swing/miura-2-rs-d-lite
+Swing,Nyos 2 RS,XS,21,17.9,swing/nyos-2-rs
+Swing,Nyos 2 RS,S,22.5,19.1,swing/nyos-2-rs
+Swing,Nyos 2 RS,SM,25,21.3,swing/nyos-2-rs
+Swing,Nyos 2 RS,ML,27,23,swing/nyos-2-rs
+Swing,Nyos 2 RS,L,30,25.5,swing/nyos-2-rs
+Swing,Nyra RS,XS,22,18.9,swing/nyra-rs
+Swing,Nyra RS,S,24.5,21,swing/nyra-rs
+Swing,Nyra RS,M,26,22.3,swing/nyra-rs
+Swing,Nyra RS,L,27.8,23.9,swing/nyra-rs
+Swing,Nyra RS,XL,30.5,26.2,swing/nyra-rs
+Swing,Sphera 2 RS,S,21.5,18.5,swing/sphera-2-rs
+Swing,Sphera 2 RS,M,23,19.8,swing/sphera-2-rs
+Swing,Sphera 2 RS,L,25.5,21.9,swing/sphera-2-rs
+Swing,Stellar RS,S,22.9,19.6,swing/stellar-rs
+Swing,Stellar RS,SM,24.5,21.1,swing/stellar-rs
+Swing,Stellar RS,ML,26,22.3,swing/stellar-rs
+Swing,Stellar RS,L,27.7,23.8,swing/stellar-rs
+Swing,Twin 3 RS,42,41.9,35.8,swing/twin-3-rs
+Swing,Verso RS,XXS,18.5,15.9,swing/verso-rs
+Swing,Verso RS,XS,20.5,17.7,swing/verso-rs
+Swing,Verso RS,S,22.5,19.4,swing/verso-rs
+Swing,Verso RS,SM,25,21.5,swing/verso-rs
+Swing,Verso RS,ML,27,23.2,swing/verso-rs
+Triple Seven,Bishop,42,41.4,35,777/bishop
+Triple Seven,Gambit,XXS,19.5,16.5,777/gambit
+Triple Seven,Gambit,XS,20.6,17.5,777/gambit
+Triple Seven,Gambit,S,22.4,19.02,777/gambit
+Triple Seven,Gambit,M,24.1,20.17,777/gambit
+Triple Seven,Gambit,L,25.8,21.9,777/gambit
+Triple Seven,K-Light 2,XS,22,18.6,777/k-light-2
+Triple Seven,K-Light 2,S,24.1,20.3,777/k-light-2
+Triple Seven,K-Light 2,MS,26.5,22.4,777/k-light-2
+Triple Seven,K-Light 2,ML,28.2,23.9,777/k-light-2
+Triple Seven,K-Light 2,L,29.7,25.1,777/k-light-2
+Triple Seven,Knight 2,XS,22,18.6,777/knight-2
+Triple Seven,Knight 2,S,24.1,20.3,777/knight-2
+Triple Seven,Knight 2,MS,26.5,22.4,777/knight-2
+Triple Seven,Knight 2,ML,28.2,23.9,777/knight-2
+Triple Seven,Knight 2,L,29.7,25.1,777/knight-2
+Triple Seven,M-Light,XS,21.5,18.2,777/m-light
+Triple Seven,M-Light,S,24.4,20.6,777/m-light
+Triple Seven,M-Light,MS,26.8,22.7,777/m-light
+Triple Seven,M-Light,ML,28.8,24.4,777/m-light
+Triple Seven,Matrix,XS,21.5,18.2,777/matrix
+Triple Seven,Matrix,S,24.4,20.6,777/matrix
+Triple Seven,Matrix,MS,26.8,22.7,777/matrix
+Triple Seven,Matrix,ML,28.8,24.4,777/matrix
+Triple Seven,Matrix,L,30,25.4,777/matrix
+Triple Seven,Q-Light 3,S,23,19.5,777/q-light-3
+Triple Seven,Q-Light 3,MS,24.3,20.5,777/q-light-3
+Triple Seven,Q-Light 3,ML,25.6,21.7,777/q-light-3
+Triple Seven,Q-Light 3,L,27.4,23.2,777/q-light-3
+Triple Seven,Queen 3,S,23,19.5,777/queen3
+Triple Seven,Queen 3,MS,24.3,20.5,777/queen3
+Triple Seven,Queen 3,ML,25.6,21.7,777/queen3
+Triple Seven,Queen 3,L,27.4,23.2,777/queen3
+Triple Seven,R-Light 4,S,22.9,19.3,777/r-light-4
+Triple Seven,R-Light 4,MS,25.1,21.2,777/r-light-4
+Triple Seven,R-Light 4,ML,26.9,22.7,777/r-light-4
+Triple Seven,R-Light 4,L,28.8,23.8,777/r-light-4
+Triple Seven,Rook 4,S,22.9,19.3,777/rook-4
+Triple Seven,Rook 4,MS,25.1,21.2,777/rook-4
+Triple Seven,Rook 4,ML,26.9,22.7,777/rook-4
+Triple Seven,Rook 4,L,28.8,23.8,777/rook-4
+UP,Cerro,S,21.6,18.5,up/cerro
+UP,Cerro,SM,23.1,19.8,up/cerro
+UP,Cerro,M,24.6,21.1,up/cerro
+UP,Cerro,L,26,22.2,up/cerro
+UP,Dena,XS,20.7,17.5,up/dena
+UP,Dena,S,23.1,19.6,up/dena
+UP,Dena,SM,25.3,21.4,up/dena
+UP,Dena,M,27.3,23.1,up/dena
+UP,Dena,L,29.2,24.8,up/dena
+UP,K2 5,38,38.39,32.4,up/k2-5
+UP,K2 5,41,41.4,34.9,up/k2-5
+UP,K2 5,44,44.43,37.5,up/k2-5
+UP,Kailash,16,16.4,13.9,up/kailash
+UP,Kailash,19,18.9,16.1,up/kailash
+UP,Kangri X,21,21.2,18,up/kangri-x
+UP,Kangri X,23,23.1,19.6,up/kangri-x
+UP,Kangri X,25,25.1,21.3,up/kangri-x
+UP,Kibo X,XS,20.4,17.4,up/kibo-x
+UP,Kibo X,S,22.3,19.2,up/kibo-x
+UP,Kibo X,SM,24.3,20.9,up/kibo-x
+UP,Kibo X,M,26.1,22.4,up/kibo-x
+UP,Kibo X,L,27.8,23.9,up/kibo-x
+UP,Lhotse X,XS,20.4,17.4,up/lhotse-x
+UP,Lhotse X,S,22.5,19.2,up/lhotse-x
+UP,Lhotse X,SM,24.5,20.9,up/lhotse-x
+UP,Lhotse X,M,26.3,22.4,up/lhotse-x
+UP,Makalu 5,S,23.1,19.8,up/makalu-5
+UP,Makalu 5,SM,25.3,21.6,up/makalu-5
+UP,Makalu 5,M,27.3,23.4,up/makalu-5
+UP,Makalu 5,L,29.1,24.9,up/makalu-5
+UP,Mana 2,21,21.2,18,up/mana-2
+UP,Mana 2,23,23.3,19.8,up/mana-2
+UP,Mana 2,25,25.3,21.5,up/mana-2
+UP,Mana 2,27,27.1,23,up/mana-2
+UP,Meru 2,S,21.4,18.3,up/meru-2
+UP,Meru 2,SM,23.3,19.9,up/meru-2
+UP,Meru 2,M,25,21.4,up/meru-2
+UP,Meru 2,L,26.5,22.7,up/meru-2
+UP,Misti,14,14,12,up/misti
+UP,Misti,16,15.97,13.7,up/misti
+UP,Misti,18,17.92,15.4,up/misti
+UP,Misti,20,20.04,17.2,up/misti
+UP,Misti,22,22.32,19.2,up/misti
+UP,Misti,24,24.77,21.3,up/misti
+UP,Misti,33-Bi,32.99,28.4,up/misti
+UP,Rimo 2,XS,21.5,18.3,up/rimo-2
+UP,Rimo 2,S,23.9,20.4,up/rimo-2
+UP,Rimo 2,SM,26.2,22.3,up/rimo-2
+UP,Rimo 2,M,28.3,24.1,up/rimo-2
+UP,Rimo 2,L,30.1,25.7,up/rimo-2
+UP,Summit X,S,21.2,18,up/summit-x
+UP,Summit X,SM,23.1,19.6,up/summit-x
+UP,Summit X,M,25.1,21.3,up/summit-x
+UP,Summit X,L,26.6,22.6,up/summit-x
+UP,Torre,S,21.6,18.6,up/torre
+UP,Torre,SM,23.2,20,up/torre
+UP,Torre,M,24.9,21.5,up/torre
+UP,Torre,L,26.5,22.8,up/torre
+UP,Torre,XL,28,24.1,up/torre
+UP,Trango X,S,21.1,17.9,up/trango-x
+UP,Trango X,SM,23.2,19.7,up/trango-x
+UP,Trango X,M,25.1,21.4,up/trango-x
+UP,Trango X,L,26.9,22.9,up/trango-x
