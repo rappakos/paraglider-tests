@@ -141,13 +141,13 @@ air-turquoise,AirDesign SUSI 4 23 (extended weight range),AirDesign,SuSi 4,23,ma
 air-turquoise,AirDesign SUSI 4 26,AirDesign,SuSi 4,26,matched,
 air-turquoise,AirDesign SUSI 4 26 (extended weight range),AirDesign,SuSi 4,26,matched,extended weight range
 air-turquoise,AirDesign UFO BI 30,AirDesign,UFO BI,30,no_specs,
-air-turquoise,AirDesign UFO2 13,AirDesign,UFO2,13,uncertain,"candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 14,AirDesign,UFO2,14,uncertain,"candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 16,AirDesign,UFO2,16,uncertain,"candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 18,AirDesign,UFO2,18,uncertain,"candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 18 (extended weight range),AirDesign,UFO2,18,uncertain,"extended weight range; candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 20,AirDesign,UFO2,20,uncertain,"candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
-air-turquoise,AirDesign UFO2 20 (extended weight range),AirDesign,UFO2,20,uncertain,"extended weight range; candidate: The new UFO, same certified weights for 16/18/20, but unclear whether it is the same wing"
+air-turquoise,AirDesign UFO2 13,AirDesign,UFO2,13,uncertain,"same wing as The new UFO, but AirDesign no longer lists this size; areas only on a dealer page"
+air-turquoise,AirDesign UFO2 14,AirDesign,UFO2,14,uncertain,"same wing as The new UFO, but AirDesign no longer lists this size; areas only on a dealer page"
+air-turquoise,AirDesign UFO2 16,AirDesign,The new UFO,16,matched,"dealer page calls the UFO 2 ""the new UFO""; its areas match AirDesign, certified weights and classes too"
+air-turquoise,AirDesign UFO2 18,AirDesign,The new UFO,18,matched,"dealer page calls the UFO 2 ""the new UFO""; its areas match AirDesign, certified weights and classes too"
+air-turquoise,AirDesign UFO2 18 (extended weight range),AirDesign,The new UFO,18,matched,"extended weight range; dealer page calls the UFO 2 ""the new UFO""; its areas match AirDesign, certified weights and classes too"
+air-turquoise,AirDesign UFO2 20,AirDesign,The new UFO,20,matched,"dealer page calls the UFO 2 ""the new UFO""; its areas match AirDesign, certified weights and classes too"
+air-turquoise,AirDesign UFO2 20 (extended weight range),AirDesign,The new UFO,20,matched,"extended weight range; dealer page calls the UFO 2 ""the new UFO""; its areas match AirDesign, certified weights and classes too"
 air-turquoise,AirDesign VIVO2 L,AirDesign,VIVO2,L,no_specs,
 air-turquoise,AirDesign VIVO2 M,AirDesign,VIVO2,M,no_specs,
 air-turquoise,AirDesign VIVO2 S,AirDesign,VIVO2,S,no_specs,
@@ -1111,9 +1111,9 @@ dhv,MAC PARA Elan 3 26,MAC PARA,Elan 3,26,matched,
 dhv,MAC PARA Elan 3 28,MAC PARA,Elan 3,28,matched,
 dhv,MAC PARA Elan 3 30,MAC PARA,Elan 3,30,matched,
 dhv,MAC PARA Elan 3 33,MAC PARA,Elan 3,33,matched,
-dhv,MAC PARA Magus LXC 22,MAC PARA,Magus LXC,22,uncertain,"candidate: Magus, same sizes and certified weights, but LXC version"
-dhv,MAC PARA Magus LXC 24,MAC PARA,Magus LXC,24,uncertain,"candidate: Magus, same sizes and certified weights, but LXC version"
-dhv,MAC PARA Magus LXC 26,MAC PARA,Magus LXC,26,uncertain,"candidate: Magus, same sizes and certified weights, but LXC version"
+dhv,MAC PARA Magus LXC 22,MAC PARA,Magus,22,matched,MAC PARA publishes the LXC test report as Magus; same weights; DHV lists 17.5 m2 projected
+dhv,MAC PARA Magus LXC 24,MAC PARA,Magus,24,matched,MAC PARA publishes the LXC test report as Magus; same areas and weights
+dhv,MAC PARA Magus LXC 26,MAC PARA,Magus,26,matched,MAC PARA publishes the LXC test report as Magus; same areas and weights
 dhv,MAC PARA Muse 5 22,MAC PARA,Muse 5,22,matched,
 dhv,MAC PARA Muse 5 25,MAC PARA,Muse 5,25,matched,
 dhv,MAC PARA Muse 5 27,MAC PARA,Muse 5,27,matched,
@@ -1205,12 +1205,12 @@ dhv,PHI ALLEGRO 20,PHI,ALLEGRO,20,matched,
 dhv,PHI ALLEGRO 21,PHI,ALLEGRO,21,matched,
 dhv,PHI ALLEGRO 22,PHI,ALLEGRO,22,matched,
 dhv,PHI ALLEGRO 24,PHI,ALLEGRO,24,matched,
-dhv,PHI ALLEGRO X-Alps 17,PHI,ALLEGRO X-Alps,17,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
-dhv,PHI ALLEGRO X-Alps 19,PHI,ALLEGRO X-Alps,19,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
-dhv,PHI ALLEGRO X-Alps 20,PHI,ALLEGRO X-Alps,20,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
-dhv,PHI ALLEGRO X-Alps 21,PHI,ALLEGRO X-Alps,21,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
-dhv,PHI ALLEGRO X-Alps 22,PHI,ALLEGRO X-Alps,22,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
-dhv,PHI ALLEGRO X-Alps 24,PHI,ALLEGRO X-Alps,24,uncertain,"candidate: ALLEGRO light, same sizes, weights differ for 17"
+dhv,PHI ALLEGRO X-Alps 17,PHI,ALLEGRO light,17,matched,PHI manual of the X-Alps lists the same areas and weights
+dhv,PHI ALLEGRO X-Alps 19,PHI,ALLEGRO light,19,matched,PHI manual of the X-Alps lists the same areas and weights
+dhv,PHI ALLEGRO X-Alps 20,PHI,ALLEGRO light,20,matched,PHI manual of the X-Alps lists the same areas and weights
+dhv,PHI ALLEGRO X-Alps 21,PHI,ALLEGRO light,21,matched,PHI manual of the X-Alps lists the same areas and weights
+dhv,PHI ALLEGRO X-Alps 22,PHI,ALLEGRO light,22,matched,PHI manual of the X-Alps lists the same areas and weights
+dhv,PHI ALLEGRO X-Alps 24,PHI,ALLEGRO light,24,matched,PHI manual of the X-Alps lists the same areas and weights
 dhv,PHI Beat 18,PHI,Beat,18,no_specs,
 dhv,PHI BEAT 18 light,PHI,BEAT light,18,no_specs,
 dhv,PHI BEAT 2 18,PHI,BEAT 2,18,matched,
