@@ -1,9 +1,9 @@
 manufacturer,model,size,area_flat_m2,area_projected_m2,source
-Advance,ALPHA,22,21.57,18.63,advance/alpha
-Advance,ALPHA,24,23.66,20.44,advance/alpha
-Advance,ALPHA,26,25.86,22.13,advance/alpha
-Advance,ALPHA,28,28.36,24.26,advance/alpha
-Advance,ALPHA,31,31.85,27.25,advance/alpha
+Advance,ALPHA 8,22,21.57,18.63,advance/alpha
+Advance,ALPHA 8,24,23.66,20.44,advance/alpha
+Advance,ALPHA 8,26,25.86,22.13,advance/alpha
+Advance,ALPHA 8,28,28.36,24.26,advance/alpha
+Advance,ALPHA 8,31,31.85,27.25,advance/alpha
 Advance,ALPHA 8 DLS,22,21.57,18.63,advance/alpha-dls
 Advance,ALPHA 8 DLS,24,23.66,20.44,advance/alpha-dls
 Advance,ALPHA 8 DLS,26,25.86,22.13,advance/alpha-dls
