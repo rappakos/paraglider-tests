@@ -34,6 +34,8 @@ compares gliders.
 - `data/` holds downloaded reports.
 - Air Turquoise download actions only consider reports from
   `AIR_TURQUOISE_PDF_CUTOFF_DATE` (in `db.py`) onwards.
+- Reports can appear on the sites long after their date. The list loaders therefore start
+  `LOOKBACK_DAYS` (in `views.py`) before the newest stored report. Known ones are ignored.
 
 ## Wing areas
 

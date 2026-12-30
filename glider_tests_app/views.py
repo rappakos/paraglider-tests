@@ -1,5 +1,6 @@
 # views.py
 import os
+from datetime import date, timedelta
 from fastapi import Request, HTTPException
 from fastapi.responses import HTMLResponse, RedirectResponse
 
@@ -17,6 +18,8 @@ ORGS = {
 
 DOWNLOAD_FOLDER = 'data/pdf'
 MIN_DATE = '2020-01-01'
+# Reports can be published long after their date, so look back from the newest known one
+LOOKBACK_DAYS = 730
 
 def get_filename(item_name:str):
     name =item_name.replace('"','').replace('/','')
@@ -159,6 +162,8 @@ async def load_reports(org: str, request: Request) -> RedirectResponse:
             start_date = await db.get_start_date(org, classification)
             if start_date is None:
                 start_date = MIN_DATE
+            else:
+                start_date = max(MIN_DATE, str(date.fromisoformat(start_date) - timedelta(days=LOOKBACK_DAYS)))
             print(classification, start_date)
 
             if org=='air-turquoise':

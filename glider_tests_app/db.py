@@ -6,7 +6,7 @@ from pandas import DataFrame, read_sql_query
 DB_NAME = './glider_tests.db'
 INIT_SCRIPT = './glider_tests_app/init_db.sql'
 START_DATE = '2020-01-01' # do not load earlier tests
-AIR_TURQUOISE_PDF_CUTOFF_DATE = "2026-09-01"
+AIR_TURQUOISE_PDF_CUTOFF_DATE = "2024-10-01"
 
 
 async def setup_db(app):
@@ -370,10 +370,13 @@ async def _save_air_turquoise_tests(page:DataFrame):
     async with aiosqlite.connect(DB_NAME) as db:
         for params in page.itertuples(index=False):
             #print(params.item_name)
+            # manufacturers get renamed on the site, the id in the link stays: '?model=Glider&id=3541&category=...'
+            same_report = params.report_link.split('&category')[0] + '&%'
             await db.execute_insert("""
                             INSERT  OR IGNORE INTO air_turquoise_reports ([report_date], [item_name], [report_link], [report_class])
                             SELECT :report_date, :item_name, :report_link, :report_class
-                        """, params)
+                            WHERE NOT EXISTS (SELECT 1 FROM air_turquoise_reports WHERE [report_link] LIKE :same_report)
+                        """, {**params._asdict(), 'same_report': same_report})
         await db.commit()
 
 async def _save_dhv_tests(page:DataFrame):

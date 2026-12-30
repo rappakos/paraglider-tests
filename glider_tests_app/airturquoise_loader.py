@@ -9,7 +9,6 @@ import subprocess
 
 
 
-AIR_TURQUOISE_PAGE_SIZE=25
 AIR_TURQUISE_BASE_URL = 'https://para-test.com'
 #AIR_TURQUISE_TEST_URL_OLD = 'https://para-test.com/component/jak2filter/?Itemid=114&issearch=1&isc=1&category_id=11&xf_3_txt={classification}&ordering=publishUp&orders[publishUp]=rpublishUp&orders[date]=date&start={index}'
 AIR_TURQUISE_TEST_URL = 'https://para-test.com/reports?page=1&category=Glider_PG_&classification={classification}&page={index}#main-content'
@@ -88,25 +87,22 @@ TEXT_DATA_OCR_TEMPLATE = [
 
 
 async def get_reports(classification:str, start_day:str):
-    page,current_day = 0, datetime.now().isoformat()[:10] # going backwards
+    page,current_day = 1, datetime.now().isoformat()[:10] # going backwards
     pages = []
     while current_day > start_day:
         print(classification, page,current_day,start_day)
-        index = page * AIR_TURQUOISE_PAGE_SIZE
 
-        table_data = await get_table_data(classification, index)
-        #print(classification, page, table_data.empty)
+        table_data = await get_table_data(classification, page)
+        if table_data.empty:
+            break
         new_data = table_data[table_data['report_date'] > start_day ]
         if not new_data.empty:
             pages.append(new_data)
         #print(table_data.to_markdown())
         # step forward
-        if table_data.empty:
-            current_day = min(table_data['report_date'])
-            page = page + 1
-        else:
-            current_day = start_day # ???
-    
+        current_day = min(table_data['report_date'])
+        page = page + 1
+
     return pages
 
 async def get_table_data(classification, index):
@@ -119,9 +115,9 @@ async def get_table_data(classification, index):
         soup = BeautifulSoup(resp.text, 'html.parser')
         #print(soup.prettify)        
         table_div = soup.find('div',{"id":"reportlist-ReportsList"})
-        tbl = table_div.find('table')
-        #assert(len(tbl.findAll('tr'))-1,AIR_TURQUOISE_PAGE_SIZE)
-        for tr in tbl.findAll('tr')[1:]:
+        tbl = table_div.find('table') if table_div else None
+        # there is no table after the last page
+        for tr in tbl.findAll('tr')[1:] if tbl else []:
             #print(tr.prettify())
             td_list=tr.findAll('td')
             report_date = datetime.strptime(td_list[0].text.strip(), '%d.%m.%Y').strftime('%Y-%m-%d')
