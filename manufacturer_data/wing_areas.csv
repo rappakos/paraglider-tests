@@ -33,6 +33,11 @@ Advance,Pi 4,22,22,19.59,advance/pi-uls
 Advance,Pi 4,24,24,21.42,advance/pi-uls
 Advance,Pi 4,26,26,23.24,advance/pi-uls
 Advance,PIBI,37,37.2,31.8,advance/pibi
+Advance,Sigma 11,20,20.4,17.4,https://www.paraglidingsanfrancisco.com/product/advance-sigma-11
+Advance,Sigma 11,22,22,18.8,https://www.paraglidingsanfrancisco.com/product/advance-sigma-11
+Advance,Sigma 11,24,23.6,20.1,https://www.paraglidingsanfrancisco.com/product/advance-sigma-11
+Advance,Sigma 11,26,25.5,21.7,https://www.paraglidingsanfrancisco.com/product/advance-sigma-11
+Advance,Sigma 11,28,27.4,23.3,https://www.paraglidingsanfrancisco.com/product/advance-sigma-11
 Advance,SIGMA 12 DLS,20,20.36,17.35,advance/sigma-dls
 Advance,SIGMA 12 DLS,22,21.96,18.71,advance/sigma-dls
 Advance,SIGMA 12 DLS,24,23.53,20.05,advance/sigma-dls
@@ -112,6 +117,12 @@ AirDesign,Vivo 3,S,24.47,20.78,airdesign/vivo-3
 AirDesign,Vivo 3,M,26.73,22.69,airdesign/vivo-3
 AirDesign,Vivo 3,L,28.67,24.34,airdesign/vivo-3
 AirDesign,Vivo 3,XL,30.64,26.01,airdesign/vivo-3
+AirDesign,Volt 4,XXS,20.05,17.17,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
+AirDesign,Volt 4,XS,21.5,18.41,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
+AirDesign,Volt 4,S,22.94,19.65,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
+AirDesign,Volt 4,M,24.68,21.14,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
+AirDesign,Volt 4,ML,26.42,22.64,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
+AirDesign,Volt 4,L,28.16,24.12,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2748-22.pdf
 AirDesign,Volt 5,XXS,19.97,17.09,airdesign/volt-5
 AirDesign,Volt 5,XS,21.4,18.33,airdesign/volt-5
 AirDesign,Volt 5,S,22.85,19.56,airdesign/volt-5
@@ -131,6 +142,15 @@ BGD,Anda,S,23,19.7,bgd/anda
 BGD,Anda,M,25,21,bgd/anda
 BGD,Anda,ML,27,24.5,bgd/anda
 BGD,Anda,L,29,26.3,bgd/anda
+BGD,Base 2,XS,21,17.8,https://www.flybgd.com/en/paragliders/base-2-intermediate-paraglider--cross-country--flybgdcom-2021-1525-0.html
+BGD,Base 2,S,23,19.5,https://www.flybgd.com/en/paragliders/base-2-intermediate-paraglider--cross-country--flybgdcom-2021-1525-0.html
+BGD,Base 2,M,25,21.2,https://www.flybgd.com/en/paragliders/base-2-intermediate-paraglider--cross-country--flybgdcom-2021-1525-0.html
+BGD,Base 2,ML,27,22.9,https://www.flybgd.com/en/paragliders/base-2-intermediate-paraglider--cross-country--flybgdcom-2021-1525-0.html
+BGD,Base 2,L,29,24.6,https://www.flybgd.com/en/paragliders/base-2-intermediate-paraglider--cross-country--flybgdcom-2021-1525-0.html
+BGD,Base 2 Lite,XS,21,17.8,https://www.flybgd.com/en/paragliders/base-2-lite--parapendio-2021-1689-0.html
+BGD,Base 2 Lite,S,23,19.5,https://www.flybgd.com/en/paragliders/base-2-lite--parapendio-2021-1689-0.html
+BGD,Base 2 Lite,M,25,21.2,https://www.flybgd.com/en/paragliders/base-2-lite--parapendio-2021-1689-0.html
+BGD,Base 2 Lite,ML,27,22.9,https://www.flybgd.com/en/paragliders/base-2-lite--parapendio-2021-1689-0.html
 BGD,Base 3,XS,20.9,17.7,bgd/base-3
 BGD,Base 3,S,22.7,19.2,bgd/base-3
 BGD,Base 3,M,24.4,20.6,bgd/base-3
@@ -140,6 +160,10 @@ BGD,Breeze,XS,20.9,17.7,bgd/breeze
 BGD,Breeze,S,22.7,19.2,bgd/breeze
 BGD,Breeze,M,24.4,20.6,bgd/breeze
 BGD,Breeze,ML,26.3,22.2,bgd/breeze
+BGD,Cure 2,S,21.5,18.1,https://www.flybgd.com/en/paragliders/cure-2--paraglider-2021-1333-0.html
+BGD,Cure 2,M,23,19.4,https://www.flybgd.com/en/paragliders/cure-2--paraglider-2021-1333-0.html
+BGD,Cure 2,ML,24.6,20.8,https://www.flybgd.com/en/paragliders/cure-2--paraglider-2021-1333-0.html
+BGD,Cure 2,L,26.8,22.6,https://www.flybgd.com/en/paragliders/cure-2--paraglider-2021-1333-0.html
 BGD,Cure 3,S,21,17.6,bgd/cure-3
 BGD,Cure 3,M,22.5,18.9,bgd/cure-3
 BGD,Cure 3,ML,24.4,20.5,bgd/cure-3
@@ -298,6 +322,11 @@ GIN,Evora,S,25.45,21.9,gin/evora
 GIN,Evora,M,27.53,23.68,gin/evora
 GIN,Evora,L,29.68,25.53,gin/evora
 GIN,Evora,XL,31.92,27.45,gin/evora
+GIN,Explorer 2,XXS,20.54,17.48,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2645-21.pdf
+GIN,Explorer 2,XS,22.1,18.81,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2645-21.pdf
+GIN,Explorer 2,S,23.99,20.43,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2645-21.pdf
+GIN,Explorer 2,M,25.96,22.1,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2645-21.pdf
+GIN,Explorer 2,L,28.07,23.89,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2645-21.pdf
 GIN,Explorer 3,XXS,20.8,17.82,gin/explorer-3
 GIN,Explorer 3,XS,22.34,19.14,gin/explorer-3
 GIN,Explorer 3,S,24,20.56,gin/explorer-3
@@ -335,6 +364,12 @@ MAC PARA,Aravis,21,20.76,18.31,macpara/aravis
 MAC PARA,Aravis,23,22.76,20.08,macpara/aravis
 MAC PARA,Aravis,25,25.33,22.35,macpara/aravis
 MAC PARA,Aravis,28,28.04,24.74,macpara/aravis
+MAC PARA,Eden 7,22,21.92,19.26,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
+MAC PARA,Eden 7,24,23.95,21.05,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
+MAC PARA,Eden 7,26,26.08,22.92,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
+MAC PARA,Eden 7,28,28.3,24.87,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
+MAC PARA,Eden 7,30,30.61,26.9,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
+MAC PARA,Eden 7,33,33.93,29.82,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2484-19.pdf
 MAC PARA,Eden 8,21,20.97,17.05,macpara/eden-8
 MAC PARA,Eden 8,23,23.45,19.07,macpara/eden-8
 MAC PARA,Eden 8,26,25.53,20.76,macpara/eden-8
@@ -378,12 +413,21 @@ MAC PARA,Verve,23,22.84,19.53,macpara/verve
 MAC PARA,Verve,25,25.31,21.64,macpara/verve
 MAC PARA,Verve,27,27.38,23.41,macpara/verve
 MAC PARA,Verve,30,30.63,26.18,macpara/verve
+Niviuk,Artik 6,21,21.5,18.33,https://niviuk.com/files/items/309_A/manual_artik_6_niviuk_paragliders_en.pdf
+Niviuk,Artik 6,23,23,19.61,https://niviuk.com/files/items/309_A/manual_artik_6_niviuk_paragliders_en.pdf
+Niviuk,Artik 6,25,24.5,20.89,https://niviuk.com/files/items/309_A/manual_artik_6_niviuk_paragliders_en.pdf
+Niviuk,Artik 6,27,27,23.02,https://niviuk.com/files/items/309_A/manual_artik_6_niviuk_paragliders_en.pdf
 Niviuk,Artik 7 P,20,20.3,17.31,niviuk/artik-7-p
 Niviuk,Artik 7 P,22,21.8,18.59,niviuk/artik-7-p
 Niviuk,Artik 7 P,23,23,19.61,niviuk/artik-7-p
 Niviuk,Artik 7 P,24,24.5,20.89,niviuk/artik-7-p
 Niviuk,Artik 7 P,26,26,22.17,niviuk/artik-7-p
 Niviuk,Artik 7 P,28,27.5,23.45,niviuk/artik-7-p
+Niviuk,Artik R,21,21.5,18.36,https://niviuk.com/files/items/1620_A/tech_data_artik_r_niviuk_paragliders.pdf
+Niviuk,Artik R,23,23,19.64,https://niviuk.com/files/items/1620_A/tech_data_artik_r_niviuk_paragliders.pdf
+Niviuk,Artik R,25,24.5,20.92,https://niviuk.com/files/items/1620_A/tech_data_artik_r_niviuk_paragliders.pdf
+Niviuk,Artik R,27,26.5,22.63,https://niviuk.com/files/items/1620_A/tech_data_artik_r_niviuk_paragliders.pdf
+Niviuk,Artik R,29,29,24.76,https://niviuk.com/files/items/1620_A/tech_data_artik_r_niviuk_paragliders.pdf
 Niviuk,Artik R2,20,19.6,16.76,niviuk/artik-r-2
 Niviuk,Artik R2,21,21,17.97,niviuk/artik-r-2
 Niviuk,Artik R2,23,22.5,19.26,niviuk/artik-r-2
@@ -431,6 +475,15 @@ Niviuk,Icepeak X-One,22,21.7,18.52,niviuk/icepeak-x-one
 Niviuk,Icepeak X-One,24,23,19.63,niviuk/icepeak-x-one
 Niviuk,Icepeak X-One,25,24.6,20.99,niviuk/icepeak-x-one
 Niviuk,Icepeak X-One,26,26.4,22.53,niviuk/icepeak-x-one
+Niviuk,Ikuma 2,22,22,18.84,https://niviuk.com/files/items/319_A/213009_DT_IKUMA2_EN.pdf
+Niviuk,Ikuma 2,24,24,20.55,https://niviuk.com/files/items/319_A/213009_DT_IKUMA2_EN.pdf
+Niviuk,Ikuma 2,26,26,22.27,https://niviuk.com/files/items/319_A/213009_DT_IKUMA2_EN.pdf
+Niviuk,Ikuma 2,28,28,23.98,https://niviuk.com/files/items/319_A/213009_DT_IKUMA2_EN.pdf
+Niviuk,Ikuma 2,30,30,25.69,https://niviuk.com/files/items/319_A/213009_DT_IKUMA2_EN.pdf
+Niviuk,Ikuma 2 P,22,22,18.84,https://niviuk.com/files/items/345_A/manual_ikuma_2_p_niviuk_paragliders_en.pdf
+Niviuk,Ikuma 2 P,24,24,20.55,https://niviuk.com/files/items/345_A/manual_ikuma_2_p_niviuk_paragliders_en.pdf
+Niviuk,Ikuma 2 P,26,26,22.27,https://niviuk.com/files/items/345_A/manual_ikuma_2_p_niviuk_paragliders_en.pdf
+Niviuk,Ikuma 2 P,28,28,23.98,https://niviuk.com/files/items/345_A/manual_ikuma_2_p_niviuk_paragliders_en.pdf
 Niviuk,Ikuma 3,20,19.8,16.87,niviuk/ikuma-3
 Niviuk,Ikuma 3,22,21.8,18.58,niviuk/ikuma-3
 Niviuk,Ikuma 3,24,23.8,20.28,niviuk/ikuma-3
@@ -683,6 +736,12 @@ PHI,ALLEGRO light,20,23.85,20.4,phi/allegro-light
 PHI,ALLEGRO light,21,25.02,21.4,phi/allegro-light
 PHI,ALLEGRO light,22,26.23,22.44,phi/allegro-light
 PHI,ALLEGRO light,24,28.62,24.48,phi/allegro-light
+PHI,BEAT,18,20.8,17.74,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
+PHI,BEAT,20,23.11,19.72,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
+PHI,BEAT,22,25.48,21.73,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
+PHI,BEAT,23,26.7,22.77,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
+PHI,BEAT,24,27.9,23.79,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
+PHI,BEAT,26,30.37,25.89,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2565-20.pdf
 PHI,BEAT 2,18,20.8,17.74,phi/beat-2
 PHI,BEAT 2,20,23.11,19.72,phi/beat-2
 PHI,BEAT 2,22,25.48,21.73,phi/beat-2
@@ -696,6 +755,13 @@ PHI,BEAT 2 light (NT),23,26.7,22.77,phi/beat-2-light-nt
 PHI,BEAT 2 light (NT),24,27.9,23.79,phi/beat-2-light-nt
 PHI,BEAT 2 light (NT),26,30.37,25.89,phi/beat-2-light-nt
 PHI,BEAT 2 light (NT),28,32.71,27.89,phi/beat-2-light-nt
+PHI,BEAT light,18,20.8,17.74,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,20,23.11,19.72,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,22,25.48,21.73,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,23,26.7,22.77,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,24,27.9,23.79,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,26,30.37,25.89,https://phi-air.com/project/beat_light-1/
+PHI,BEAT light,28,32.71,27.89,https://phi-air.com/project/beat_light-1/
 PHI,C RONDO,190,35.38,29.97,phi/c-rondo
 PHI,C RONDO,210,38.92,32.97,phi/c-rondo
 PHI,C RONDO,230,41.37,35.05,phi/c-rondo
@@ -705,6 +771,18 @@ PHI,FANTASIA 2,20,23.69,20.52,phi/fantasia-2
 PHI,FANTASIA 2,22,26.08,22.59,phi/fantasia-2
 PHI,FANTASIA 2,24,28.3,24.51,phi/fantasia-2
 PHI,FANTASIA 2,26,30.78,26.66,phi/fantasia-2
+PHI,MAESTRO 2,19,21.86,18.82,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2705-22.pdf
+PHI,MAESTRO 2,21,24.17,20.82,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2705-22.pdf
+PHI,MAESTRO 2,22,25.35,21.81,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2705-22.pdf
+PHI,MAESTRO 2,23,26.45,22.77,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2705-22.pdf
+PHI,MAESTRO 2,25,28.72,24.71,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2705-22.pdf
+PHI,MAESTRO 2 light,17,19.58,16.96,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,18,20.59,17.83,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,19,21.86,18.82,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,21,24.17,20.82,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,22,25.35,21.81,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,23,26.45,22.77,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
+PHI,MAESTRO 2 light,25,28.72,24.71,https://service.dhv.de/dbfiles/tmo/betriebsanweisungen/B_GS-01-2735-22.pdf
 PHI,MAESTRO 3,19,21.75,18.62,phi/maestro-3
 PHI,MAESTRO 3,21,24.12,20.65,phi/maestro-3
 PHI,MAESTRO 3,22,25.29,21.66,phi/maestro-3
@@ -789,11 +867,21 @@ Skywalk,Arak 2,95,24.97,21.39,skywalk/arak-2
 Skywalk,Arak 2,105,26.54,22.73,skywalk/arak-2
 Skywalk,Arak 2,115,28.29,24.23,skywalk/arak-2
 Skywalk,Arak 2,135,30.67,26.27,skywalk/arak-2
+Skywalk,Arak Air,XXS,21.4,18.3,https://skywalk.info/download/31785
+Skywalk,Arak Air,XS,23.3,20,https://skywalk.info/download/31785
+Skywalk,Arak Air,S,24.8,21.3,https://skywalk.info/download/31785
+Skywalk,Arak Air,M,26.4,22.6,https://skywalk.info/download/31785
+Skywalk,Arak Air,L,28.6,24.5,https://skywalk.info/download/31785
 Skywalk,Arak Air 2,70+,20.33,17.41,skywalk/arak-air-2
 Skywalk,Arak Air 2,80+,22.44,19.22,skywalk/arak-air-2
 Skywalk,Arak Air 2,95+,24.84,21.28,skywalk/arak-air-2
 Skywalk,Arak Air 2,105+,26.4,22.61,skywalk/arak-air-2
 Skywalk,Arak Air 2,115+,28.14,24.1,skywalk/arak-air-2
+Skywalk,Chili 5,XXS,22.79,19.54,https://skywalk.info/download/33845
+Skywalk,Chili 5,XS,24.53,21.03,https://skywalk.info/download/33845
+Skywalk,Chili 5,S,26.35,22.59,https://skywalk.info/download/33845
+Skywalk,Chili 5,M,28.23,24.2,https://skywalk.info/download/33845
+Skywalk,Chili 5,L,30.18,25.88,https://skywalk.info/download/33845
 Skywalk,Chili 6,75,20.8,17.65,skywalk/chili-6
 Skywalk,Chili 6,85,22.4,19.01,skywalk/chili-6
 Skywalk,Chili 6,95,24.25,20.58,skywalk/chili-6
@@ -880,6 +968,10 @@ Supair,Leaf 3 Light,XS,20.5,17.22,supair/leaf-3-light
 Supair,Leaf 3 Light,S,24,20.16,supair/leaf-3-light
 Supair,Leaf 3 Light,M,26.7,22.43,supair/leaf-3-light
 Supair,Leaf 3 Light,ML,29,24.36,supair/leaf-3-light
+Supair,Savage,XS,22.5,18.88,https://www.supair.com/document/notices/notice_SAVAGE_EN.pdf
+Supair,Savage,S,24.5,20.57,https://www.supair.com/document/notices/notice_SAVAGE_EN.pdf
+Supair,Savage,M,26,21.82,https://www.supair.com/document/notices/notice_SAVAGE_EN.pdf
+Supair,Savage,ML,27.5,23.08,https://www.supair.com/document/notices/notice_SAVAGE_EN.pdf
 Supair,Savage 2,XS,20.2,17.06,supair/savage-2
 Supair,Savage 2,S,22.15,18.71,supair/savage-2
 Supair,Savage 2,MS,24.33,20.55,supair/savage-2
@@ -977,6 +1069,11 @@ Triple Seven,R-Light 4,S,22.9,19.3,777/r-light-4
 Triple Seven,R-Light 4,MS,25.1,21.2,777/r-light-4
 Triple Seven,R-Light 4,ML,26.9,22.7,777/r-light-4
 Triple Seven,R-Light 4,L,28.8,23.8,777/r-light-4
+Triple Seven,Rook 3,XS,21.3,18,https://777gliders.com/gliders/rook-3/
+Triple Seven,Rook 3,S,23.8,20.2,https://777gliders.com/gliders/rook-3/
+Triple Seven,Rook 3,MS,25.3,21.4,https://777gliders.com/gliders/rook-3/
+Triple Seven,Rook 3,ML,26.5,22.4,https://777gliders.com/gliders/rook-3/
+Triple Seven,Rook 3,L,28.5,24.1,https://777gliders.com/gliders/rook-3/
 Triple Seven,Rook 4,S,22.9,19.3,777/rook-4
 Triple Seven,Rook 4,MS,25.1,21.2,777/rook-4
 Triple Seven,Rook 4,ML,26.9,22.7,777/rook-4

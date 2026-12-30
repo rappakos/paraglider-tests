@@ -44,6 +44,8 @@ compares gliders.
 - To add new reports: run the preview, which lists unmapped reports, and add one line per
   report. For new wings, first collect the specs in `../paraglider-manufacturers` and add
   their areas to `wing_areas.csv`. Keep manufacturer and model names as they are there.
+  For discontinued wings, put the URL of the manual or spec page in `source` instead. Leave
+  out areas that are only on dealer pages.
 - Before setting `matched`, compare the certified weight range of the report with the
   manufacturer's. If the model name differs and can't be confirmed, use `uncertain` and
   name the candidate in `note`.
