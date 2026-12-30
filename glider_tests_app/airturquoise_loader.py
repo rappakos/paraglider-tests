@@ -5,6 +5,7 @@ from bs4 import BeautifulSoup
 from datetime import datetime
 from pypdf import PdfReader
 from shutil import which
+import subprocess
 
 
 
@@ -19,6 +20,11 @@ TEST_PARAMS_TEMPLATE = [
     '(?:Harness to risers distance \(cm\))\s(?P<depth_min>\d{2,3})\s(?P<depth_max>\d{2,3})',
     '(?:Distance between risers \(cm\))\s(?P<width_min>(\d{2,3}|0))\s(?P<width_max>\d{2,3})', 
     '(?:Total weight in flight \(kg\))\s(?P<weight_min>(\d{2,3}|0))\s(?P<weight_max>\d{2,3})'
+]
+
+TEST_PARAMS = [
+    'testpilots', 'harnesses',
+    'depth_min', 'depth_max', 'width_min', 'width_max', 'weight_min', 'weight_max'
 ]
 
 TEST_PARAMS_OCR_TEMPLATE = [
@@ -185,8 +191,27 @@ async def extract_pdf_data(item_name:str, filename:str):
 
 async def extract_param_data(item_name:str, filename:str):
     textrows = await extract_textrows(item_name, filename)
+    params = filter_parameters(item_name, textrows)
+    if not has_all_parameters(params):
+        params = extract_layout_params(item_name, filename)
 
-    return filter_parameters(item_name, textrows)
+    return params
+
+def has_all_parameters(params):
+    return all(name in params for name in TEST_PARAMS)
+
+def extract_layout_params(item_name:str, filename:str):
+    """Read the parameters from the text layer with pdftotext, None if any is missing.
+
+    pypdf returns the table of the newer reports out of order, and OCR can misread the numbers.
+    """
+    if which('pdftotext') is None: # part of poppler-utils
+        print('pdftotext not found')
+        return None
+    result = subprocess.run(['pdftotext', '-layout', '-l', '1', filename, '-'], capture_output=True, encoding='utf-8')
+    textrows = [' '.join(row.split()) for row in result.stdout.split('\n')]
+    params = filter_parameters(item_name, textrows, from_ocr=True) # same row format as the OCR text
+    return params if has_all_parameters(params) else None
 
 async def extract_ocr_data(item_name:str, filename:str):
     import os
@@ -231,7 +256,12 @@ async def extract_ocr_data(item_name:str, filename:str):
 
     print(textrows)
     if not failed:
-        params = filter_parameters(item_name, textrows, from_ocr=True)
+        params = extract_layout_params(item_name, filename)
+        if params is None:
+            params = filter_parameters(item_name, textrows, from_ocr=True)
+            if not has_all_parameters(params):
+                print(f"!!! {item_name}: parameters incomplete, not saved: {params}")
+                params = None
         print(params)
         evaluations = filter_evaluations(item_name, textrows, from_ocr=True)
         return params, pd.DataFrame(evaluations)
